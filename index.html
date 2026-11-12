@@ -24,17 +24,17 @@ preloader: true
   <section class="hero" id="top">
     <div class="hero-top">
       <h2 class="hero-roles reveal-lines" id="roles">
-        <span class="line"><span>Seguridad ofensiva</span></span>
+        <span class="line"><span>Analista de ciberseguridad</span></span>
         <span class="line"><span>Herramientas propias</span></span>
         <span class="line"><span>Madrid</span></span>
       </h2>
       <div class="hero-side">
         <p class="hero-desc fade-up" id="hero-desc" style="--fy:16px">
-          Construyo herramientas de ciberseguridad y las publico para que cualquiera pueda usarlas.
+          Soy Iván. Me formo en ciberseguridad, practico seguridad ofensiva y construyo herramientas que publico para que cualquiera pueda usarlas.
         </p>
         <div class="hero-ctas fade-up" id="hero-ctas" style="--fy:16px;--d:100ms">
-          <a class="btn btn-primary" href="#descargar" data-scroll>Descargar ZGuard {% include arrow.html %}</a>
-          <a class="btn btn-ghost" href="#zintercept" data-scroll>Ver ZIntercept</a>
+          <a class="btn btn-primary" href="#sobre-mi" data-scroll>Conóceme {% include arrow.html %}</a>
+          <a class="btn btn-ghost" href="#aplicaciones" data-scroll>Ver mis herramientas</a>
         </div>
       </div>
     </div>
@@ -70,6 +70,31 @@ preloader: true
         <li class="principle fade-up" style="--d:90ms"><h3>Publico lo que funciona</h3><p>Prefiero pocas aplicaciones que se puedan usar de verdad a muchas a medio terminar.</p></li>
         <li class="principle fade-up" style="--d:180ms"><h3>Sin humo</h3><p>Ni promesas vacías ni capturas inventadas. Lo que ves aquí es lo que hay.</p></li>
       </ul>
+    </div>
+
+    <!-- Formación e insignias: primero quién soy, luego lo que hago -->
+    <div class="about-extra">
+      <div class="trayecto fade-up">
+        <h3 class="mini-h">Formación</h3>
+        <ol class="trayecto-list">
+          <li><span class="t-año">2026</span><div><b>Máster en Ciberseguridad, Hacking Ético y Seguridad Ofensiva</b><span>EIP International Business School</span></div></li>
+          <li><span class="t-año">En curso</span><div><b>Técnico Superior en ASIR</b><span>Administración de sistemas informáticos en red</span></div></li>
+          <li><span class="t-año">2024</span><div><b>Técnico en SMR</b><span>Sistemas microinformáticos y redes</span></div></li>
+        </ol>
+      </div>
+      <div class="insignias fade-up" style="--d:90ms">
+        <h3 class="mini-h">Insignias verificadas</h3>
+        <p class="insignias-nota">Cursos de Cisco Networking Academy. Pulsa una para comprobarla en Credly.</p>
+        <ul class="insignias-list">
+          {%- for b in site.data.insignias %}
+          <li><a class="insignia" href="https://www.credly.com/badges/{{ b.id }}" target="_blank" rel="noopener noreferrer" aria-label="{{ b.nombre }}, de {{ b.emisor }}. Ver en Credly (se abre en otra pestaña)">
+            <img src="{{ '/assets/img/insignias/' | append: b.img | relative_url }}" alt="" width="240" height="240" loading="lazy">
+            <span class="insignia-nombre">{{ b.nombre }}</span>
+            <span class="insignia-meta">{{ b.emisor }} · {{ b.fecha }} {% include arrow.html %}</span>
+          </a></li>
+          {%- endfor %}
+        </ul>
+      </div>
     </div>
   </section>
 

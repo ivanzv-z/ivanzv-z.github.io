@@ -1,0 +1,18 @@
+# Insignias de Credly. Para añadir una nueva:
+#   1. Guarda su imagen en assets/img/insignias/ (cuadrada, unos 240 px).
+#   2. Copia un bloque y cambia los datos. "id" es el código largo de su enlace de Credly.
+- nombre: Introduction to Cybersecurity
+  emisor: Cisco
+  fecha: nov 2026
+  id: 56ec5c4e-9eff-4b0e-9cd7-768ecd12fa64
+  img: ciber.webp
+- nombre: Networking Basics
+  emisor: Cisco
+  fecha: nov 2026
+  id: 2709b637-7f92-4f35-84ee-e3eab164e2cd
+  img: redes.webp
+- nombre: Python Essentials 1
+  emisor: Cisco
+  fecha: nov 2026
+  id: fe1cb26b-cbc4-43a8-9e71-e32925098ecf
+  img: python.webp
