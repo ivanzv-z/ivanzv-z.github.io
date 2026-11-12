@@ -9,7 +9,7 @@
   function paint(theme) {
     root.setAttribute("data-theme", theme);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", theme === "dark" ? "#14110e" : "#ffffff");
+    if (meta) meta.setAttribute("content", theme === "dark" ? "#0d0f1c" : "#f5f3ef");
     var b = document.getElementById("theme-toggle");
     if (b) {
       b.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
