@@ -2,6 +2,7 @@
 layout: post
 title: Añadir una exclusión en el antivirus de Windows
 date: 2026-10-31 18:00:00 +0100
+categoria: Windows
 description: Cuando Microsoft Defender bloquea un programa en el que confías, puedes excluir solo esa carpeta en lugar de apagar la protección entera.
 ---
 

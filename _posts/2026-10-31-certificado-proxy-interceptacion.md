@@ -2,6 +2,7 @@
 layout: post
 title: Dónde instalar el certificado de un proxy de interceptación
 date: 2026-10-31 20:00:00 +0100
+categoria: Seguridad
 description: Para ver tráfico HTTPS el navegador tiene que confiar en la CA del proxy. Hazlo en un navegador de pruebas, nunca en todo el sistema.
 ---
 

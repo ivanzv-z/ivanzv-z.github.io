@@ -1,0 +1,44 @@
+name: Dejar una reseña
+description: Cuenta qué tal fue trabajar con Iván Z o usar sus herramientas.
+title: "Reseña: "
+labels: ["reseña"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por tomarte un minuto. Iván revisa cada reseña antes de publicarla en ivanzv-z.github.io.
+  - type: input
+    id: nombre
+    attributes:
+      label: Tu nombre
+      description: Como quieres que salga en la web.
+    validations:
+      required: true
+  - type: input
+    id: sobre
+    attributes:
+      label: ¿Sobre qué es?
+      description: Por ejemplo, "Web para mi negocio" o "Uso ZGuard".
+    validations:
+      required: true
+  - type: dropdown
+    id: nota
+    attributes:
+      label: Nota
+      options: ["5", "4", "3", "2", "1"]
+    validations:
+      required: true
+  - type: textarea
+    id: texto
+    attributes:
+      label: Tu reseña
+      description: Qué te gustó y qué mejorarías.
+    validations:
+      required: true
+  - type: checkboxes
+    id: permiso
+    attributes:
+      label: Permiso
+      options:
+        - label: Acepto que esta reseña y mi nombre se publiquen en la web de Iván Z.
+          required: true

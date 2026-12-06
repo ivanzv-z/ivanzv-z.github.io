@@ -4,14 +4,14 @@ Web de Iván Z: https://ivanzv-z.github.io
 
 GitHub Pages la compila sola con Jekyll cada vez que subes cambios. No hay que instalar nada.
 
-## Publicar un apunte nuevo
+## Publicar una entrada nueva del blog
 
 1. Copia `_drafts/plantilla-apunte.md` a la carpeta `_posts/`.
 2. Cámbiale el nombre a `AÑO-MES-DÍA-nombre-corto.md`, por ejemplo `2026-11-05-wireshark-filtros.md`.
-   La parte `nombre-corto` será la dirección: `ivanzv-z.github.io/apuntes/wireshark-filtros/`.
-3. Arriba del todo cambia `title`, `date` y `description`.
+   La parte `nombre-corto` será la dirección: `ivanzv-z.github.io/blog/wireshark-filtros/`.
+3. Arriba del todo cambia `title`, `date`, `categoria` (Seguridad, Web, Linux, Windows u Homelab) y `description`.
 4. Escribe el texto debajo de la segunda línea `---`.
-5. Sube los cambios (ver abajo). En uno o dos minutos aparece en la portada.
+5. Sube los cambios (ver abajo). En uno o dos minutos aparece en el blog (y en la portada si es de las seis últimas).
 
 ### Imágenes
 
@@ -33,20 +33,13 @@ image: /assets/apuntes/nombre-corto/portada.png
 image_alt: Qué se ve en la imagen
 ```
 
-## Añadir una plantilla a «Proyectos»
-
-1. Guarda la captura en `assets/img/proyectos/plantilla-nombre.webp` (1200x750).
-2. Edita `_data/plantillas.yml`, copia un bloque y cambia `slug` (el mismo `nombre` del archivo), `nombre`, `sector` y `alt`.
-
-Las capturas de TiendasYa (web, área de cliente y gestor) están en `assets/img/proyectos/` con el prefijo `tiendasya-`.
-
 ## Cambiar los datos de contacto
 
 Están en `_config.yml`: `email`, `linkedin`, `fiverr` y `github`. Salen en el pie de todas las páginas.
 
-## Añadir una app al taller
+## Publicar una reseña
 
-Edita `_data/taller.yml`, copia un bloque entero y cambia los textos. Se pinta sola en la portada.
+Cuando alguien deja una reseña (issue en GitHub con la etiqueta «reseña» o por email), cópiala en `_data/resenas.yml` siguiendo el ejemplo del propio archivo. Solo reseñas reales y con permiso.
 
 ## Cambiar el enlace de descarga de ZIntercept
 
@@ -65,13 +58,14 @@ git push
 | Carpeta / archivo | Qué es |
 | --- | --- |
 | `index.html` | Portada |
-| `_posts/` | Apuntes publicados |
+| `_posts/` | Entradas del blog |
+| `blog/` | Página con todas las entradas |
+| `apuntes/` | Redirecciones de las direcciones antiguas |
 | `_drafts/` | Borradores y plantilla (no se publican) |
-| `_data/taller.yml` | Apps "En el taller" |
-| `_data/plantillas.yml` | Plantillas de la sección Proyectos |
+| `_data/resenas.yml` | Reseñas publicadas |
 | `_data/insignias.yml` | Insignias de Credly |
 | `_layouts/` | Plantilla general y de artículo |
 | `_includes/` | Menú, pie y piezas comunes |
 | `assets/css/site.css` | Estilos |
 | `assets/js/site.js` | Animaciones |
-| `assets/apuntes/` | Imágenes de los apuntes |
+| `assets/apuntes/` | Imágenes de las entradas |

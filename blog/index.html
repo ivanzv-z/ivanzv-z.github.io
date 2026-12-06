@@ -1,0 +1,24 @@
+---
+layout: default
+title: Blog
+body_class: page blog-page
+description: Entradas sobre ciberseguridad, desarrollo web, Linux y Windows, escritas para entenderse a la primera.
+---
+{%- assign cats = "Seguridad,Web,Linux,Windows,Homelab" | split: "," -%}
+<section class="article blog-index">
+  <header class="blog-head">
+    <h1 class="article-title reveal-lines" data-split>Blog.</h1>
+    <p class="article-lead fade-up">{{ site.posts | size }} entradas sobre seguridad, webs y sistemas. Cosas que he aprendido trabajando, contadas sin rodeos.</p>
+    <div class="filtros fade-up" role="group" aria-label="Filtrar por tema">
+      <button type="button" class="filtro" data-f="todo" aria-pressed="true">Todo</button>
+      {%- for c in cats %}
+      <button type="button" class="filtro" data-f="{{ c | slugify }}" aria-pressed="false">{{ c }}</button>
+      {%- endfor %}
+    </div>
+  </header>
+  <ol class="notes" id="lista-blog" aria-live="polite">
+    {%- for post in site.posts %}
+    {%- include entrada.html post=post %}
+    {%- endfor %}
+  </ol>
+</section>

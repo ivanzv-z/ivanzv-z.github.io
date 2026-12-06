@@ -2,6 +2,7 @@
 layout: post
 title: Carpetas de Windows que niegan el acceso aunque seas administrador
 date: 2026-10-31 19:00:00 +0100
+categoria: Windows
 description: Lo que aprendí compilando ZIntercept para Windows, cuando cada intento fallaba con "Acceso denegado" en una carpeta distinta.
 ---
 

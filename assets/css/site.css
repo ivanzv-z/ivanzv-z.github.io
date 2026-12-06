@@ -19,7 +19,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;appear
   --font-sans:"Onest",sans-serif;
   --font-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
 
-  /* Paleta dic 2026: verde petróleo (protagonista, a juego con TiendasYa) + oro (chispa) + blanco verdoso (fondo) */
+  /* Paleta dic 2026: verde petróleo (protagonista) + coral (impacto, su complementario) + blanco verdoso (aire) */
   --bg:#f3f6f5;             /* blanco con un punto de verde */
   --surface:#e8eeec;
   --surface-2:#dde5e3;
@@ -30,8 +30,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;appear
   --accent:#0f6e74;         /* petróleo: botones, nombre, enlaces grandes (6:1 con blanco) */
   --accent-ink:#0b585d;     /* petróleo para texto pequeño (7,5:1) */
   --on-accent:#ffffff;
-  --coral:#b07d00;          /* oro: solo detalles (›, cursor, puntos) */
-  --coral-ink:#835b00;      /* oro oscuro para texto pequeño (5,6:1) */
+  --coral:#ff7043;          /* coral: el color de impacto (›, cursor, botón de contacto) */
+  --coral-ink:#b23e17;      /* coral oscuro para texto pequeño (5,4:1) */
+  --on-coral:#0b2d30;       /* texto sobre coral (5,3:1) */
   --glow:rgba(15,110,116,.3);
   --dark:#0e4d52;           /* petróleo del logo */
   --scroll:#b9c9c7;
@@ -94,29 +95,46 @@ code{font-family:var(--font-mono);font-size:.9em;background:var(--surface-2);pad
 .btn svg{width:1rem;height:1rem;transition:transform .25s var(--ease-out)}
 .btn-primary{background:var(--accent);color:var(--on-accent)}
 .btn-ghost{box-shadow:inset 0 0 0 1px var(--line-strong)}
+.btn-coral{background:var(--coral);color:var(--on-coral)}
 @media (hover:hover) and (pointer:fine){
   .btn-primary:hover{background:var(--dark);color:#fff}
   .btn-ghost:hover{box-shadow:inset 0 0 0 1px var(--text)}
   .btn:hover svg{transform:translate(2px,-2px)}
 }
 
-/* ---------- Preloader ---------- */
-#preloader{position:fixed;inset:0;z-index:var(--z-preloader);display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;
-  gap:.75rem;padding:var(--gutter);color:#eef4f3;transition:transform .8s var(--ease-in-out)}
-#preloader::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--dark)}
+/* ---------- Pantalla de carga: el logo ›Z_ se dibuja como en una terminal ---------- */
+#preloader{position:fixed;inset:0;z-index:var(--z-preloader);display:grid;place-items:center;background:#0e4d52;color:#f3f6f5;
+  transition:transform .8s var(--ease-in-out),opacity .4s ease}
 #preloader.wipe{transform:translateY(-100%)}
 #preloader.done{display:none}
-.pl-brand{font-family:var(--font-display);font-size:var(--fs-h3);text-transform:uppercase;line-height:1;transition:opacity .3s}
-.pl-count{font-family:var(--font-display);font-size:var(--fs-display);line-height:1;font-variant-numeric:tabular-nums;transition:opacity .3s}
-.pl-count i{font-style:normal;color:var(--coral)}
-#preloader.fade .pl-brand,#preloader.fade .pl-count{opacity:0}
-@media (min-width:640px){#preloader{flex-direction:row;align-items:flex-end;justify-content:space-between}}
+.pl-mark{display:flex;flex-direction:column;align-items:center;gap:1.6rem;transition:transform .5s var(--ease-out),opacity .35s ease}
+#preloader.fade .pl-mark{transform:scale(.94);opacity:0}
+.pl-logo{width:clamp(8rem,28vmin,14rem);height:auto;overflow:visible}
+.pl-logo path,.pl-frame{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.pl-frame{stroke:rgba(243,246,245,.22);stroke-width:1.5;animation:pl-draw .9s var(--ease-in-out) forwards}
+.pl-chev{stroke:#ff7043;stroke-width:7.5;animation:pl-draw .45s var(--ease-out) .35s forwards}
+.pl-z{stroke:#f3f6f5;stroke-width:10.5;animation:pl-draw .8s cubic-bezier(.65,0,.35,1) .6s forwards}
+.pl-cur{fill:#ff7043;opacity:0;animation:pl-cur 1s steps(1,end) 1.35s infinite}
+@keyframes pl-draw{to{stroke-dashoffset:0}}
+@keyframes pl-cur{0%{opacity:1}50%{opacity:0}}
+.pl-word{display:flex;overflow:hidden;font-family:var(--font-display);font-size:clamp(1.6rem,5vmin,2.4rem);letter-spacing:.14em;line-height:1.1;text-transform:uppercase}
+.pl-word span{display:inline-block;transform:translateY(110%);animation:pl-up .6s var(--ease-out) forwards;animation-delay:calc(1.05s + var(--i) * 55ms)}
+@keyframes pl-up{to{transform:none}}
+.pl-bar{width:clamp(8rem,28vmin,14rem);height:2px;background:rgba(243,246,245,.16);border-radius:2px;overflow:hidden}
+.pl-bar i{display:block;height:100%;width:100%;background:#ff7043;transform:scaleX(0);transform-origin:left}
+@media (prefers-reduced-motion:reduce){
+  .pl-logo path,.pl-frame{animation:none;stroke-dashoffset:0}
+  .pl-cur{animation:none;opacity:1}
+  .pl-word span{animation:none;transform:none}
+  #preloader{transition:opacity .4s ease}
+  #preloader.wipe{transform:none;opacity:0}
+}
 
 /* ---------- Navegación ---------- */
 .site-header{position:fixed;inset-inline:0;top:0;z-index:var(--z-nav);transition:transform .35s var(--ease-out)}
 .site-header::before{content:"";position:absolute;inset:0;background:var(--bg);border-bottom:1px solid var(--line);opacity:0;transition:opacity .3s ease}
 .site-header.solid::before{opacity:1}
-.site-header.hidden{transform:translateY(-100%)}
+
 .site-nav{position:relative;display:flex;align-items:center;justify-content:space-between;height:4.5rem;padding:0 var(--gutter)}
 .logo{display:flex;align-items:center;gap:.7rem;position:relative;z-index:60}
 .logo svg{width:2.25rem;height:2.25rem}
@@ -166,7 +184,7 @@ code{font-family:var(--font-mono);font-size:.9em;background:var(--surface-2);pad
 .portrait.in{opacity:1;transform:none}
 .portrait img{width:100%;height:100%;object-fit:cover;transform:scale(1.07)}
 .scan{position:absolute;inset-inline:0;top:0;height:32%;pointer-events:none;mix-blend-mode:screen;
-  background:linear-gradient(to bottom,transparent,rgba(255,201,64,.28) 80%,transparent);
+  background:linear-gradient(to bottom,transparent,rgba(255,112,67,.3) 80%,transparent);
   animation:scan 4.8s linear infinite}
 @keyframes scan{from{transform:translateY(-100%)}to{transform:translateY(320%)}}
 
@@ -356,7 +374,6 @@ a.note:active{transform:none}
 
 /* Movimiento reducido: sin desplazamientos, se conservan los fundidos */
 @media (prefers-reduced-motion:reduce){
-  #preloader{display:none}
   .scan{animation:none;opacity:0}
   .line>span,.hero-name .ch{transform:none!important;transition:none!important}
   .fade-up,.portrait{transform:none!important}
@@ -407,8 +424,9 @@ body.from-app .hero-top{padding-top:3rem}
   --accent:#3fa9af;         /* petróleo claro para fondo oscuro (6:1) */
   --accent-ink:#7ccbd0;     /* 9:1 */
   --on-accent:#071e20;
-  --coral:#ffc940;
-  --coral-ink:#ffd36b;
+  --coral:#ff8a63;
+  --coral-ink:#ffa182;
+  --on-coral:#071e20;
   --glow:rgba(63,169,175,.28);
   --dark:#041517;
   --scroll:#1e4549;
@@ -446,10 +464,6 @@ body.from-app .hero-top{padding-top:3rem}
 @media (prefers-reduced-motion:reduce){.hero-name.in .cur{animation:none}}
 /* líneas de arriba como órdenes */
 .hero-roles .line>span::before{content:"›";color:var(--coral);margin-right:.35em}
-/* pantalla de carga con el logo */
-.pl-brand{display:flex;align-items:center;gap:.75rem}
-.pl-brand svg{width:2.6rem;height:2.6rem}
-.pl-brand .logo-cursor{animation:cursor-blink .7s steps(1,end) infinite}
 
 /* ---------- Sobre mí: formación e insignias ---------- */
 .about-extra{margin-top:var(--section);display:grid;grid-template-columns:1fr;gap:3.5rem}
@@ -509,3 +523,38 @@ body.from-app .hero-top{padding-top:3rem}
 @media (max-width:640px){.contacto a{grid-template-columns:1fr auto;gap:.35rem 1rem}.contacto span{grid-column:1 / -1}.contacto b{font-size:1.75rem}}
 .end-h{font-size:var(--fs-display)}
 .contacto b.minus{text-transform:none;letter-spacing:0}
+
+/* ---------- Proyectos: TiendasYa vista por encima ---------- */
+.shots-ty{position:relative;padding-right:14%}
+.shots-ty .shot-movil{position:absolute;right:0;bottom:-2.5rem;width:24%}
+.shots-ty .shot-movil img{aspect-ratio:600/1298;border-radius:calc(var(--radius) * 2)}
+@media (max-width:640px){.shots-ty{padding-right:18%}.shots-ty .shot-movil{width:30%;bottom:-1.5rem}}
+.btn-coral svg{width:1rem;height:1rem}
+@media (hover:hover) and (pointer:fine){.btn-coral:hover{background:var(--text);color:var(--bg)}}
+
+/* ---------- Blog ---------- */
+.note-side{display:flex;flex-direction:column;gap:.5rem}
+.note-cat{font-size:var(--fs-small);font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:var(--coral-ink)}
+.blog-mas{margin-top:3rem}
+.blog-index{padding-top:9rem}
+.blog-head{max-width:72rem}
+.filtros{margin-top:2.5rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.filtro{height:2.5rem;padding:0 1.1rem;border-radius:99px;font-size:.9rem;font-weight:500;box-shadow:inset 0 0 0 1px var(--line-strong);transition:background-color .2s ease,color .2s ease,box-shadow .2s ease,transform .16s var(--ease-out)}
+.filtro:active{transform:scale(.97)}
+.filtro[aria-pressed="true"]{background:var(--text);color:var(--bg);box-shadow:none}
+@media (hover:hover) and (pointer:fine){.filtro[aria-pressed="false"]:hover{box-shadow:inset 0 0 0 1px var(--text)}}
+.notes li[hidden]{display:none}
+
+/* ---------- Reseñas ---------- */
+.resenas{margin-top:4rem;display:grid;grid-template-columns:1fr;gap:2.5rem var(--gutter)}
+@media (min-width:900px){.resenas{grid-template-columns:1fr 1fr}}
+.resena{border-top:1px solid var(--line);padding-top:1.75rem}
+.resena-texto{font-size:var(--fs-lead);line-height:1.5}
+.resena footer{margin-top:1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;color:var(--muted);font-size:.95rem}
+.resena footer b{color:var(--text);font-weight:600}
+.resena-nota{display:inline-flex;gap:.25rem}
+.resena-nota i{width:.6rem;height:.6rem;border-radius:99px;box-shadow:inset 0 0 0 1px var(--coral-ink)}
+.resena-nota i.on{background:var(--coral)}
+.resenas-vacio{margin-top:4rem;font-size:var(--fs-h3);font-weight:600;letter-spacing:-.015em;line-height:1.25;max-width:28ch;border-top:1px solid var(--line);padding-top:2rem}
+.resenas-cta{margin-top:2.5rem;display:flex;flex-wrap:wrap;gap:.75rem}
+.resenas-nota{margin-top:1.25rem;max-width:56ch;font-size:var(--fs-small);line-height:1.6;color:var(--muted)}

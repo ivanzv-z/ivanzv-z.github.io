@@ -1,0 +1,8 @@
+# Reseñas que salen en la portada. Solo de personas reales.
+# Cuando llegue una (formulario de GitHub o email), copia este bloque quitando las # y rellénalo:
+#
+# - nombre: Nombre y apellido o como quiera salir
+#   sobre: Web para su peluquería   (qué hiciste para esa persona, o "Usuario de ZGuard")
+#   nota: 5                          (de 1 a 5)
+#   texto: "Lo que escribió, tal cual."
+[]

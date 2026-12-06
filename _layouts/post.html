@@ -9,13 +9,14 @@ body_class: article-page
 
 <article class="article">
   <header class="article-head">
-    <a class="back" href="{{ '/' | relative_url }}#apuntes">
+    <a class="back" href="{{ '/blog/' | relative_url }}">
       <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3.5L5.5 8l4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Todos los apuntes
+      Todo el blog
     </a>
     <p class="article-meta fade-up" style="--fy:12px">
       <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{% include fecha.html fecha=page.date %}</time>
       <span>{{ minutos }} min de lectura</span>
+      {%- if page.categoria %}<span>{{ page.categoria }}</span>{% endif %}
     </p>
     <h1 class="article-title reveal-lines" data-split>{{ page.title }}</h1>
     {%- if page.description %}
@@ -33,7 +34,7 @@ body_class: article-page
 {{ content }}
   </div>
 
-  <nav class="article-nav" aria-label="Más apuntes">
+  <nav class="article-nav" aria-label="Más entradas del blog">
     {%- if page.previous %}
     <a class="article-nav-link prev" href="{{ page.previous.url | relative_url }}">
       <span>Anterior</span>

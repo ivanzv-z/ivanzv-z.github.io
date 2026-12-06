@@ -149,10 +149,6 @@ function frame(now) {
   }
 
   header.classList.toggle("solid", y > 40);
-  if (!menuOpen) {
-    if (y > navY + 4 && y > 240) header.classList.add("hidden");
-    else if (y < navY - 4) header.classList.remove("hidden");
-  }
   navY = y;
   requestAnimationFrame(frame);
 }
@@ -176,7 +172,6 @@ const fromZGuard = new URLSearchParams(location.search).get("ref") === "zguard";
 const hashTarget = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1)))
   : (fromZGuard ? document.getElementById("zguard") : null);
 let seen = false;
-try { seen = sessionStorage.getItem("ivanz-intro") === "1"; } catch (e) {}
 
 // Abierta desde ZIntercept (primera pestaña del navegador de pruebas):
 // aviso de primeros pasos y sin preloader, para que cargue al momento.
@@ -190,20 +185,24 @@ if (fromApp && welcome) {
 }
 const pl = $("#preloader");
 
-if (pl && !reduce && !seen && !hashTarget) {
-  try { sessionStorage.setItem("ivanz-intro", "1"); } catch (e) {}
+// Pantalla de carga: el logo se dibuja (≈1,5 s) y la barra sigue la carga real de la página.
+if (pl && !seen && !hashTarget) {
   lockScroll(true); scrollTo(0, 0);
-  const num = $("#pl-num"), t0 = performance.now(), DUR = 1600;
+  const bar = $("#pl-bar"), t0 = performance.now(), MIN = reduce ? 900 : 1900;
+  let loaded = document.readyState === "complete";
+  addEventListener("load", () => { loaded = true; }, { once: true });
   const tick = now => {
-    const p = Math.min((now - t0) / DUR, 1);
-    num.textContent = Math.round((1 - Math.pow(1 - p, 3)) * 100);
+    const t = Math.min((now - t0) / MIN, 1);
+    const p = loaded ? t : Math.min(t, .85);
+    bar.style.transform = `scaleX(${1 - Math.pow(1 - p, 2)})`;
     if (p < 1) return requestAnimationFrame(tick);
     pl.classList.add("fade");
     setTimeout(() => {
       pl.classList.add("wipe");
-      setTimeout(heroIn, 220);
-      pl.addEventListener("transitionend", () => { pl.classList.add("done"); lockScroll(false); }, { once: true });
-    }, 380);
+      setTimeout(heroIn, reduce ? 0 : 220);
+      const end = e => { if (e.target !== pl) return; pl.removeEventListener("transitionend", end); pl.classList.add("done"); lockScroll(false); };
+      pl.addEventListener("transitionend", end);
+    }, 360);
   };
   requestAnimationFrame(tick);
 } else {
@@ -259,3 +258,16 @@ if (lb) {
 }
 
 addEventListener("keydown", e => { if (e.key === "Escape" && menuOpen) setMenu(false); });
+
+/* ---------- Blog: filtro por tema ---------- */
+const filtros = $$(".filtro"), lista = $("#lista-blog");
+if (filtros.length && lista) {
+  const aplicar = f => {
+    filtros.forEach(b => b.setAttribute("aria-pressed", b.dataset.f === f ? "true" : "false"));
+    $$("li", lista).forEach(li => { li.hidden = f !== "todo" && li.dataset.cat !== f; });
+  };
+  filtros.forEach(b => b.addEventListener("click", () => aplicar(b.dataset.f)));
+}
+
+/* Bloques de código desplazables: que se puedan recorrer con el teclado */
+$$(".prose pre").forEach(pre => { pre.tabIndex = 0; pre.setAttribute("role", "region"); pre.setAttribute("aria-label", "Código"); });

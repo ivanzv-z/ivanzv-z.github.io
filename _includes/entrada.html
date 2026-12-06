@@ -1,0 +1,14 @@
+{%- assign p = include.post -%}
+      <li class="fade-up" data-cat="{{ p.categoria | default: 'Seguridad' | slugify }}">
+        <a class="note" href="{{ p.url | relative_url }}">
+          <div class="note-side">
+            <time datetime="{{ p.date | date: '%Y-%m-%d' }}">{% include fecha.html fecha=p.date %}</time>
+            <span class="note-cat">{{ p.categoria | default: 'Seguridad' }}</span>
+          </div>
+          <div>
+            <h3>{{ p.title }}</h3>
+            <p>{{ p.description | default: p.excerpt | strip_html | truncatewords: 40 }}</p>
+            <span class="note-more">Leer {% include arrow.html %}</span>
+          </div>
+        </a>
+      </li>

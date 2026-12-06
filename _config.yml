@@ -1,6 +1,6 @@
 # Configuración de la web de Iván Z (GitHub Pages + Jekyll)
 title: Iván Z
-description: Portfolio de Iván Z, analista de ciberseguridad y desarrollador web en Madrid. Webs a medida, herramientas de seguridad y apuntes técnicos.
+description: Portfolio de Iván Z, analista de ciberseguridad y desarrollador web en Madrid. Webs a medida, herramientas de seguridad y un blog práctico.
 url: https://ivanzv-z.github.io
 baseurl: ""
 lang: es
@@ -15,6 +15,8 @@ github: https://github.com/ivanzv-z
 email: iazv.ivan@gmail.com
 linkedin: https://www.linkedin.com/in/i-zubizarreta
 fiverr: https://www.fiverr.com/ivanzubizarreta
+# Formulario para dejar reseñas (issue de GitHub con plantilla)
+resena_form: https://github.com/ivanzv-z/ivanzv-z.github.io/issues/new?template=resena.yml
 zintercept_repo: https://github.com/ivanzv-z/zintercept
 zintercept_win: https://github.com/ivanzv-z/zintercept/releases/latest/download/ZIntercept-Setup-x64.exe
 zintercept_deb: https://github.com/ivanzv-z/zintercept/releases/latest/download/zintercept-amd64.deb
@@ -28,8 +30,8 @@ zguard_repo: https://github.com/ivanzv-z/zguard
 zguard_win: https://github.com/ivanzv-z/zguard/releases/latest/download/ZGuard-Setup-x64.exe
 zguard_win_size: 101 MB
 
-# Cada apunte queda en /apuntes/nombre-del-archivo/
-permalink: /apuntes/:title/
+# Cada entrada del blog queda en /blog/nombre-del-archivo/
+permalink: /blog/:title/
 
 markdown: kramdown
 kramdown:

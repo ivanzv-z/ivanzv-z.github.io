@@ -1,7 +1,8 @@
 ---
 layout: post
-title: Título del apunte
-date: 2026-11-01 12:00:00 +0100
+title: Título de la entrada
+date: 2026-12-10 19:00:00 +0100
+categoria: Seguridad   # Seguridad, Web, Linux, Windows u Homelab
 description: Una o dos frases que salen en la portada y debajo del título.
 # image: /assets/apuntes/nombre-del-apunte/portada.png   (opcional: imagen grande arriba)
 # image_alt: Qué se ve en la imagen

@@ -102,61 +102,39 @@ preloader: true
   <section class="section" id="proyectos" style="padding-top:0">
     <div class="sec-head">
       <h2 class="h-section reveal-lines" style="max-width:12ch" data-split>Proyectos.</h2>
-      <p class="sec-aside fade-up">Lo que he diseñado y programado, con capturas de cómo funciona.</p>
+      <p class="sec-aside fade-up">Lo que estoy construyendo ahora mismo.</p>
     </div>
 
     <article class="flag flag-proyecto" id="tiendasya">
-      <figure class="shot shot-main fade-up">
-        <img src="{{ '/assets/img/proyectos/tiendasya-web.webp' | relative_url }}" alt="Portada de la web de TiendasYa en verde petróleo, con el titular y el botón para pedir presupuesto" width="1200" height="750" loading="lazy">
-      </figure>
+      <div class="shots-ty fade-up">
+        <figure class="shot">
+          <img src="{{ '/assets/img/proyectos/tiendasya-web.webp' | relative_url }}" alt="Portada de la web de TiendasYa en ordenador: titular «Tu web profesional, hecha y cuidada por nosotros» sobre verde petróleo" width="1200" height="750" loading="lazy">
+        </figure>
+        <figure class="shot shot-movil">
+          <img src="{{ '/assets/img/proyectos/tiendasya-movil.webp' | relative_url }}" alt="La misma portada de TiendasYa vista en un móvil" width="600" height="1298" loading="lazy">
+        </figure>
+      </div>
       <div class="flag-body">
         <span class="flag-status fade-up">Mi proyecto de empresa · En preparación</span>
         <h3 class="fade-up" style="--d:60ms">TiendasYa</h3>
-        <p class="fade-up" style="--d:120ms">Webs a medida para negocios locales, en WordPress, sin temas comprados ni constructores visuales. Lo he hecho todo yo: diseño, código y servidor.</p>
+        <p class="fade-up" style="--d:120ms">Webs a medida para negocios locales. El negocio me cuenta qué necesita, yo diseño y programo su web, la publico y la mantengo.</p>
         <ul class="flag-facts fade-up" style="--d:180ms">
-          <li><span>Código</span><span>Un tema y dos plugins escritos desde cero, en PHP y JavaScript sin frameworks.</span></li>
-          <li><span>Clientes</span><span>Área privada donde el cliente ve su web, señala cambios sobre la propia página y paga con Stripe. Acceso con Google.</span></li>
-          <li><span>Gestión</span><span>Presupuestos, contratos, cobros, renovaciones y reseñas verificadas en un solo panel.</span></li>
-          <li><span>Seguridad</span><span>Permisos por usuario, protección CSRF, cabeceras y pruebas automáticas de accesibilidad y regresión antes de cada versión.</span></li>
-          <li><span>Servidor</span><span>Contenedores en Proxmox, preparado para pasar a un servidor propio por cliente.</span></li>
+          <li><span>Para el negocio</span><span>Una web propia, rápida y sin plantillas compradas, que funciona igual de bien en el móvil.</span></li>
+          <li><span>Para el cliente</span><span>Un espacio privado desde el que sigue su proyecto y pide cambios sin perderse en correos.</span></li>
+          <li><span>Por dentro</span><span>WordPress con código propio, pagos con Stripe y la seguridad revisada antes de cada versión.</span></li>
         </ul>
+        <div class="dl fade-up" style="--d:240ms">
+          <a class="btn btn-coral" href="{{ site.fiverr }}" target="_blank" rel="noopener noreferrer">Encárgame una web {% include arrow.html %}</a>
+        </div>
       </div>
     </article>
-
-    <div class="shots fade-up">
-      <figure class="shot">
-        <img src="{{ '/assets/img/proyectos/tiendasya-area.webp' | relative_url }}" alt="Área de cliente: la web del cliente dentro de un visor, con dos notas señaladas sobre el titular y un botón" width="1200" height="750" loading="lazy">
-        <figcaption>Área de cliente: pide cambios señalando la página.</figcaption>
-      </figure>
-      <figure class="shot">
-        <img src="{{ '/assets/img/proyectos/tiendasya-gestor.webp' | relative_url }}" alt="Gestor interno de TiendasYa: menú lateral, lista de tareas atrasadas y avisos antes de publicar" width="1200" height="750" loading="lazy">
-        <figcaption>Gestor: lo atrasado arriba, todo lo demás a un clic. Datos de prueba.</figcaption>
-      </figure>
-    </div>
-
-    <h3 class="workshop-h reveal-lines" data-split>Plantillas</h3>
-    <p class="workshop-sub fade-up">Diecisiete diseños para sectores distintos, cada uno con su propia estructura. Los textos son de ejemplo.</p>
-    <ul class="plantillas">
-      {%- for t in site.data.plantillas %}
-      <li class="fade-up"{% cycle '', ' style="--d:90ms"', ' style="--d:180ms"' %}>
-        <figure class="shot">
-          <img src="{{ '/assets/img/proyectos/plantilla-' | append: t.slug | append: '.webp' | relative_url }}" alt="Plantilla {{ t.nombre }}: {{ t.alt }}" width="1200" height="750" loading="lazy">
-          <figcaption><b>{{ t.nombre }}</b> {{ t.sector }}</figcaption>
-        </figure>
-      </li>
-      {%- endfor %}
-    </ul>
-    <div class="proyectos-cta fade-up">
-      <p>¿Necesitas una web así para tu negocio?</p>
-      <a class="btn btn-primary" href="{{ site.fiverr }}" target="_blank" rel="noopener noreferrer">Encárgamela en Fiverr {% include arrow.html %}</a>
-    </div>
   </section>
 
-  <!-- Herramientas: ZGuard y ZIntercept + taller -->
+  <!-- Herramientas: ZGuard y ZIntercept -->
   <section class="section" id="aplicaciones" style="padding-top:0">
     <div class="sec-head">
       <h2 class="h-section reveal-lines" style="max-width:13ch" data-split>Herramientas que puedes usar hoy.</h2>
-      <p class="sec-aside fade-up">ZGuard y ZIntercept ya se pueden descargar. Las demás siguen en el taller.</p>
+      <p class="sec-aside fade-up">ZGuard y ZIntercept, gratis y para descargar.</p>
     </div>
 
     <span id="descargar" class="anchor" aria-hidden="true"></span>
@@ -194,7 +172,7 @@ upd.exe       → servidor de malware · <b>bloqueado</b></div>
     <article class="flag flag--rev" id="zintercept">
       <div class="liquid fade-up is-live">
         <div class="liquid-inner">
-          <div class="ph" style="--g1:rgba(255,201,64,.45);--gx:78%;--gy:16%">
+          <div class="ph" style="--g1:rgba(255,112,67,.4);--gx:78%;--gy:16%">
             <div class="ph-top"><span>Proxy de interceptación</span><span>Windows y Linux</span></div>
             <div class="ph-code">proxy   127.0.0.1:8080
 CA      generada en local</div>
@@ -220,46 +198,50 @@ CA      generada en local</div>
       </div>
     </article>
 
-    <h3 class="workshop-h reveal-lines" data-split>En el taller</h3>
-    <p class="workshop-sub fade-up">Lo que sigo construyendo. Saldrán aquí cuando estén listas para usarse.</p>
-    <ul class="projects">
-      {%- for app in site.data.taller %}
-      <li class="fade-up"{% cycle '', ' style="--d:120ms"' %}>
-        <article class="card">
-          <div class="liquid"><div class="liquid-inner"><div class="ph" style="--g1:{{ app.tono }}">
-            <div class="ph-top"><span>{{ app.arriba[0] }}</span><span>{{ app.arriba[1] }}</span></div>
-            <div class="ph-title">{{ app.titulo }}</div>
-          </div></div></div>
-          <div class="card-row">
-            <div><h4>{{ app.nombre }}</h4><p>{{ app.texto }}</p></div>
-            <div class="card-meta">{{ app.estado }}</div>
-          </div>
-        </article>
+  </section>
+
+  <!-- Blog: las seis últimas entradas -->
+  <section class="section" id="blog" style="padding-top:0">
+    <span id="apuntes" class="anchor" aria-hidden="true"></span>
+    <div class="sec-head">
+      <h2 class="h-section reveal-lines" style="max-width:12ch" data-split>Blog.</h2>
+      <p class="sec-aside fade-up">Seguridad, webs y Linux explicados para que se entiendan a la primera.</p>
+    </div>
+    <ol class="notes">
+      {%- for post in site.posts limit: 6 %}
+      {%- include entrada.html post=post %}
+      {%- endfor %}
+    </ol>
+    <div class="blog-mas fade-up">
+      <a class="btn btn-primary" href="{{ '/blog/' | relative_url }}">Ver las {{ site.posts | size }} entradas {% include arrow.html %}</a>
+    </div>
+  </section>
+
+  <!-- Reseñas -->
+  <section class="section" id="resenas" style="padding-top:0">
+    <div class="sec-head">
+      <h2 class="h-section reveal-lines" style="max-width:12ch" data-split>Reseñas.</h2>
+      <p class="sec-aside fade-up">¿Hemos trabajado juntos o has usado mis herramientas? Cuéntalo.</p>
+    </div>
+    {%- if site.data.resenas and site.data.resenas.size > 0 %}
+    <ul class="resenas">
+      {%- for r in site.data.resenas %}
+      <li class="fade-up"{% cycle '', ' style="--d:90ms"' %}>
+        <blockquote class="resena">
+          <p class="resena-texto">{{ r.texto }}</p>
+          <footer><b>{{ r.nombre }}</b>{% if r.sobre %} <span>{{ r.sobre }}</span>{% endif %}<span class="resena-nota" aria-label="{{ r.nota }} de 5">{% for i in (1..5) %}<i class="{% if i <= r.nota %}on{% endif %}"></i>{% endfor %}</span></footer>
+        </blockquote>
       </li>
       {%- endfor %}
     </ul>
-  </section>
-
-  <!-- Apuntes -->
-  <section class="section" id="apuntes" style="padding-top:0">
-    <div class="sec-head">
-      <h2 class="h-section reveal-lines" style="max-width:12ch" data-split>Apuntes técnicos.</h2>
-      <p class="sec-aside fade-up">No es un blog. Son las notas que me habría gustado encontrar a mano.</p>
+    {%- else %}
+    <p class="resenas-vacio fade-up">Todavía no hay reseñas publicadas. La primera puede ser la tuya.</p>
+    {%- endif %}
+    <div class="resenas-cta fade-up">
+      <a class="btn btn-coral" href="{{ site.resena_form }}" target="_blank" rel="noopener noreferrer">Dejar una reseña {% include arrow.html %}</a>
+      <a class="btn btn-ghost" href="mailto:{{ site.email }}?subject=Rese%C3%B1a%20para%20Iv%C3%A1n%20Z">Enviarla por email</a>
     </div>
-    <ol class="notes">
-      {%- for post in site.posts %}
-      <li class="fade-up">
-        <a class="note" href="{{ post.url | relative_url }}">
-          <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{% include fecha.html fecha=post.date %}</time>
-          <div>
-            <h3>{{ post.title }}</h3>
-            <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 40 }}</p>
-            <span class="note-more">Leer apunte {% include arrow.html %}</span>
-          </div>
-        </a>
-      </li>
-      {%- endfor %}
-    </ol>
+    <p class="resenas-nota fade-up">El formulario está en GitHub y necesita una cuenta. Si no tienes, mándala por email. Reviso cada reseña antes de publicarla para que solo salgan las de personas reales.</p>
   </section>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
