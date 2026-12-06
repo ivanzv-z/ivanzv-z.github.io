@@ -566,3 +566,11 @@ body.from-app .hero-top{padding-top:3rem}
 /* Fondo del logo semitransparente: deja ver el nombre que hay detrás */
 .portrait-logo .logo-fondo{fill-opacity:.55}
 .portrait-logo{box-shadow:0 30px 60px -34px rgba(11,45,48,.4)}
+
+/* ---------- Capturas de las apps ---------- */
+.app-shots{display:flex;flex-direction:column;gap:1rem}
+.app-thumbs{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.app-thumbs figcaption{font-size:var(--fs-small)}
+.app-shots .shot img{aspect-ratio:16/10;object-position:left top}
+.app-nota{font-size:var(--fs-small);color:var(--muted)}
+@media (min-width:1024px){.flag--rev .app-shots{order:2}.flag--rev .flag-body{order:1}.flag .app-shots{align-self:center}}
