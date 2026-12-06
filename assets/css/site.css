@@ -563,3 +563,6 @@ body.from-app .hero-top{padding-top:3rem}
 .portrait-logo{border-radius:22%;background:none;overflow:visible;box-shadow:0 40px 80px -30px rgba(11,45,48,.55)}
 .portrait-logo svg{width:100%;height:100%;display:block}
 :root[data-theme="dark"] .portrait-logo{box-shadow:0 0 0 1px rgba(238,244,243,.12),0 40px 90px -30px rgba(0,0,0,.8)}
+/* Fondo del logo semitransparente: deja ver el nombre que hay detrás */
+.portrait-logo .logo-fondo{fill-opacity:.55}
+.portrait-logo{box-shadow:0 30px 60px -34px rgba(11,45,48,.4)}
