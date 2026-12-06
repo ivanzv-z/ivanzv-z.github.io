@@ -1,0 +1,26 @@
+# Plantillas de TiendasYa que salen en "Proyectos".
+# La imagen va en assets/img/proyectos/plantilla-<slug>.webp (1200x750).
+- slug: compas
+  nombre: Compás
+  sector: para grupos de música
+  alt: titular grande «Que no pare la fiesta» sobre fondo oscuro
+- slug: mantel
+  nombre: Mantel
+  sector: para restaurantes
+  alt: titular en serif sobre fondo verde oliva y botón para reservar mesa
+- slug: pulso
+  nombre: Pulso
+  sector: para entrenadores personales
+  alt: titular enorme en negro «Más fuerte que ayer»
+- slug: voltio
+  nombre: Voltio
+  sector: para tiendas de tecnología
+  alt: fondo negro con titular verde en letra de terminal
+- slug: obra
+  nombre: Obra
+  sector: para reformas
+  alt: titular sobre fondo ocre y botón amarillo para pedir presupuesto
+- slug: lente
+  nombre: Lente
+  sector: para fotógrafos
+  alt: titular en mayúsculas sobre fondo marrón oscuro

@@ -113,7 +113,7 @@ addEventListener("resize", fitName);
 
 const track = $("#marquee");
 if (track) {
-  const words = ["Seguridad ofensiva", "Interceptación HTTPS", "Herramientas propias", "Pentesting", "Windows", "Linux", "Python", "Electron"];
+  const words = ["Seguridad ofensiva", "Webs a medida", "Pentesting", "WordPress", "PHP", "Python", "Herramientas propias", "Linux"];
   track.innerHTML = [...words, ...words].map(w => `<span class="marquee-item">${w}</span>`).join("");
 }
 $$(".card").forEach(c => liquid($(".ph", c), c));
@@ -218,7 +218,7 @@ function setMenu(open) {
   menuOpen = open;
   burger.classList.toggle("open", open); menu.classList.toggle("open", open);
   burger.setAttribute("aria-expanded", open); burger.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
-  menu.setAttribute("aria-hidden", !open);
+  menu.setAttribute("aria-hidden", !open); menu.inert = !open;
   $$("a", menu).forEach((a, i) => a.style.transitionDelay = open ? (100 + i * 70) + "ms" : "0ms");
   if (open) header.classList.remove("hidden");
   lockScroll(open);
@@ -243,7 +243,7 @@ if (lb) {
     setTimeout(() => { lb.hidden = true; lbImg.src = ""; }, 200);
     lockScroll(false); opener?.focus();
   };
-  $$(".prose img, .article-cover img").forEach(img => {
+  $$(".prose img, .article-cover img, .shot img").forEach(img => {
     img.tabIndex = 0; img.setAttribute("role", "button");
     img.setAttribute("aria-label", "Ampliar imagen: " + (img.alt || ""));
     const open = () => {

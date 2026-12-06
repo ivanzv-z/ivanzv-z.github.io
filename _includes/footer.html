@@ -1,16 +1,18 @@
 {%- assign home = '/' | relative_url -%}
-<footer class="end">
+<footer class="end" id="contacto">
   <h2 class="end-h reveal-lines" data-split-raw>
-    <span class="line"><span>Hecho para</span></span>
-    <span class="line"><span class="acc">usarse.</span></span>
+    <span class="line"><span>¿Hablamos?</span></span>
   </h2>
-  <div class="end-cta fade-up">
-    <a class="btn btn-primary" href="{{ home }}#descargar" data-scroll>Descargar ZGuard {% include arrow.html %}</a>
-  </div>
+  <p class="end-lead fade-up">Para una web, una revisión de seguridad o una oferta de trabajo. Respondo en uno o dos días.</p>
+  <ul class="contacto fade-up">
+    <li><a href="mailto:{{ site.email }}"><span>Email</span><b class="minus">{{ site.email }}</b>{% include arrow.html %}</a></li>
+    <li><a href="{{ site.linkedin }}" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><b>i-zubizarreta</b>{% include arrow.html %}</a></li>
+    <li><a href="{{ site.fiverr }}" target="_blank" rel="noopener noreferrer"><span>Fiverr</span><b>Encárgame una web</b>{% include arrow.html %}</a></li>
+    <li><a href="{{ site.github }}" target="_blank" rel="noopener noreferrer"><span>GitHub</span><b>ivanzv-z</b>{% include arrow.html %}</a></li>
+  </ul>
   <div class="footer-bottom">
     <div class="signature">Iván Z</div>
     <div class="footer-meta">
-      <a href="{{ site.github }}" target="_blank" rel="noopener noreferrer">GitHub {% include arrow.html %}</a>
       <a href="{{ site.sugerencias }}" target="_blank" rel="noopener noreferrer">Sugerir una mejora {% include arrow.html %}</a>
       <a href="{{ site.seguridad }}" target="_blank" rel="noopener noreferrer">Avisar de un fallo de seguridad {% include arrow.html %}</a>
       <span class="fine">© {{ site.time | date: "%Y" }} Iván Z. Madrid, España</span>

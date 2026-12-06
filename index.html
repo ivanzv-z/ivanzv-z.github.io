@@ -24,17 +24,17 @@ preloader: true
   <section class="hero" id="top">
     <div class="hero-top">
       <h2 class="hero-roles reveal-lines" id="roles">
-        <span class="line"><span>Analista de ciberseguridad</span></span>
-        <span class="line"><span>Herramientas propias</span></span>
+        <span class="line"><span>Ciberseguridad</span></span>
+        <span class="line"><span>Desarrollo web</span></span>
         <span class="line"><span>Madrid</span></span>
       </h2>
       <div class="hero-side">
         <p class="hero-desc fade-up" id="hero-desc" style="--fy:16px">
-          Soy Iván. Me formo en ciberseguridad, practico seguridad ofensiva y construyo herramientas que publico para que cualquiera pueda usarlas.
+          Soy Iván, analista de ciberseguridad y desarrollador web. Hago webs a medida para negocios y herramientas de seguridad que publico para que cualquiera pueda usarlas.
         </p>
         <div class="hero-ctas fade-up" id="hero-ctas" style="--fy:16px;--d:100ms">
-          <a class="btn btn-primary" href="#sobre-mi" data-scroll>Conóceme {% include arrow.html %}</a>
-          <a class="btn btn-ghost" href="#aplicaciones" data-scroll>Ver mis herramientas</a>
+          <a class="btn btn-primary" href="#proyectos" data-scroll>Ver proyectos</a>
+          <a class="btn btn-ghost" href="#contacto" data-scroll>Contactar</a>
         </div>
       </div>
     </div>
@@ -62,12 +62,12 @@ preloader: true
       <div>
         <h2 class="h-section reveal-lines" style="max-width:15ch" data-split>Construyo lo que después intento romper.</h2>
         <p class="story-lead fade-up">
-          Trabajo entre la seguridad ofensiva y el desarrollo. Cuando me falta una herramienta, la escribo. Cuando aguanta mis propias pruebas, la publico aquí para que la uses tú también.
+          Trabajo entre la seguridad ofensiva y el desarrollo. Hago webs para negocios con la seguridad pensada desde el primer día, y cuando me falta una herramienta, la escribo y la publico aquí.
         </p>
       </div>
       <ul>
-        <li class="principle fade-up"><h3>Nace de un problema real</h3><p>Cada herramienta sale de algo que necesité yo mismo, no de una lista de funciones imaginadas.</p></li>
-        <li class="principle fade-up" style="--d:90ms"><h3>Publico lo que funciona</h3><p>Prefiero pocas aplicaciones que se puedan usar de verdad a muchas a medio terminar.</p></li>
+        <li class="principle fade-up"><h3>Nace de un problema real</h3><p>Cada web y cada herramienta sale de una necesidad concreta, no de una lista de funciones imaginadas.</p></li>
+        <li class="principle fade-up" style="--d:90ms"><h3>Publico lo que funciona</h3><p>Prefiero pocos proyectos que se puedan usar de verdad a muchos a medio terminar.</p></li>
         <li class="principle fade-up" style="--d:180ms"><h3>Sin humo</h3><p>Ni promesas vacías ni capturas inventadas. Lo que ves aquí es lo que hay.</p></li>
       </ul>
     </div>
@@ -98,7 +98,61 @@ preloader: true
     </div>
   </section>
 
-  <!-- Aplicaciones: ZIntercept protagonista + taller -->
+  <!-- Proyectos -->
+  <section class="section" id="proyectos" style="padding-top:0">
+    <div class="sec-head">
+      <h2 class="h-section reveal-lines" style="max-width:12ch" data-split>Proyectos.</h2>
+      <p class="sec-aside fade-up">Lo que he diseñado y programado, con capturas de cómo funciona.</p>
+    </div>
+
+    <article class="flag flag-proyecto" id="tiendasya">
+      <figure class="shot shot-main fade-up">
+        <img src="{{ '/assets/img/proyectos/tiendasya-web.webp' | relative_url }}" alt="Portada de la web de TiendasYa en verde petróleo, con el titular y el botón para pedir presupuesto" width="1200" height="750" loading="lazy">
+      </figure>
+      <div class="flag-body">
+        <span class="flag-status fade-up">Mi proyecto de empresa · En preparación</span>
+        <h3 class="fade-up" style="--d:60ms">TiendasYa</h3>
+        <p class="fade-up" style="--d:120ms">Webs a medida para negocios locales, en WordPress, sin temas comprados ni constructores visuales. Lo he hecho todo yo: diseño, código y servidor.</p>
+        <ul class="flag-facts fade-up" style="--d:180ms">
+          <li><span>Código</span><span>Un tema y dos plugins escritos desde cero, en PHP y JavaScript sin frameworks.</span></li>
+          <li><span>Clientes</span><span>Área privada donde el cliente ve su web, señala cambios sobre la propia página y paga con Stripe. Acceso con Google.</span></li>
+          <li><span>Gestión</span><span>Presupuestos, contratos, cobros, renovaciones y reseñas verificadas en un solo panel.</span></li>
+          <li><span>Seguridad</span><span>Permisos por usuario, protección CSRF, cabeceras y pruebas automáticas de accesibilidad y regresión antes de cada versión.</span></li>
+          <li><span>Servidor</span><span>Contenedores en Proxmox, preparado para pasar a un servidor propio por cliente.</span></li>
+        </ul>
+      </div>
+    </article>
+
+    <div class="shots fade-up">
+      <figure class="shot">
+        <img src="{{ '/assets/img/proyectos/tiendasya-area.webp' | relative_url }}" alt="Área de cliente: la web del cliente dentro de un visor, con dos notas señaladas sobre el titular y un botón" width="1200" height="750" loading="lazy">
+        <figcaption>Área de cliente: pide cambios señalando la página.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="{{ '/assets/img/proyectos/tiendasya-gestor.webp' | relative_url }}" alt="Gestor interno de TiendasYa: menú lateral, lista de tareas atrasadas y avisos antes de publicar" width="1200" height="750" loading="lazy">
+        <figcaption>Gestor: lo atrasado arriba, todo lo demás a un clic. Datos de prueba.</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="workshop-h reveal-lines" data-split>Plantillas</h3>
+    <p class="workshop-sub fade-up">Diecisiete diseños para sectores distintos, cada uno con su propia estructura. Los textos son de ejemplo.</p>
+    <ul class="plantillas">
+      {%- for t in site.data.plantillas %}
+      <li class="fade-up"{% cycle '', ' style="--d:90ms"', ' style="--d:180ms"' %}>
+        <figure class="shot">
+          <img src="{{ '/assets/img/proyectos/plantilla-' | append: t.slug | append: '.webp' | relative_url }}" alt="Plantilla {{ t.nombre }}: {{ t.alt }}" width="1200" height="750" loading="lazy">
+          <figcaption><b>{{ t.nombre }}</b> {{ t.sector }}</figcaption>
+        </figure>
+      </li>
+      {%- endfor %}
+    </ul>
+    <div class="proyectos-cta fade-up">
+      <p>¿Necesitas una web así para tu negocio?</p>
+      <a class="btn btn-primary" href="{{ site.fiverr }}" target="_blank" rel="noopener noreferrer">Encárgamela en Fiverr {% include arrow.html %}</a>
+    </div>
+  </section>
+
+  <!-- Herramientas: ZGuard y ZIntercept + taller -->
   <section class="section" id="aplicaciones" style="padding-top:0">
     <div class="sec-head">
       <h2 class="h-section reveal-lines" style="max-width:13ch" data-split>Herramientas que puedes usar hoy.</h2>
@@ -109,7 +163,7 @@ preloader: true
     <article class="flag" id="zguard">
       <div class="liquid fade-up is-live">
         <div class="liquid-inner">
-          <div class="ph" style="--g1:rgba(49,91,255,.4);--gx:22%;--gy:20%">
+          <div class="ph" style="--g1:rgba(15,110,116,.4);--gx:22%;--gy:20%">
             <div class="ph-top"><span>Monitor de red y cortafuegos</span><span>Windows</span></div>
             <svg class="ph-mark" viewBox="160 182 704 752" aria-hidden="true"><path d="M794 470 V500 Q794 742 512 864 Q230 742 230 500 V252 H794 L360 596 H664" fill="none" stroke="currentColor" stroke-width="92" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <div class="ph-code">chrome.exe    → youtube.com · Reino Unido
@@ -140,7 +194,7 @@ upd.exe       → servidor de malware · <b>bloqueado</b></div>
     <article class="flag flag--rev" id="zintercept">
       <div class="liquid fade-up is-live">
         <div class="liquid-inner">
-          <div class="ph" style="--g1:rgba(255,112,67,.4);--gx:78%;--gy:16%">
+          <div class="ph" style="--g1:rgba(255,201,64,.45);--gx:78%;--gy:16%">
             <div class="ph-top"><span>Proxy de interceptación</span><span>Windows y Linux</span></div>
             <div class="ph-code">proxy   127.0.0.1:8080
 CA      generada en local</div>
@@ -207,3 +261,10 @@ CA      generada en local</div>
       {%- endfor %}
     </ol>
   </section>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+  <button class="lightbox-close" type="button" aria-label="Cerrar imagen">
+    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </button>
+  <img alt="">
+</div>

@@ -2,14 +2,15 @@
 <header class="site-header" id="site-header">
   <nav class="site-nav" aria-label="Principal">
     <a href="{{ home }}#top" class="logo" data-scroll aria-label="Iván Z, volver al inicio">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><rect class="logo-bg" x=".75" y=".75" width="98.5" height="98.5" rx="21.5" fill="#12152b"/><g transform="translate(3 -2.5)"><path d="M15 36 L27 47 L15 58" fill="none" stroke="#ff7043" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M37 28 H73 L37 66 H73" fill="none" stroke="#f5f3ef" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/><rect class="logo-cursor" x="61" y="74" width="20" height="7.5" rx="2" fill="#ff7043"/></g></svg>
+      <svg viewBox="0 0 100 100" aria-hidden="true"><rect class="logo-bg" x=".75" y=".75" width="98.5" height="98.5" rx="21.5" fill="#0e4d52"/><g transform="translate(3 -2.5)"><path d="M15 36 L27 47 L15 58" fill="none" stroke="#ffc940" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M37 28 H73 L37 66 H73" fill="none" stroke="#f3f6f5" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/><rect class="logo-cursor" x="61" y="74" width="20" height="7.5" rx="2" fill="#ffc940"/></g></svg>
       <span class="logo-name">Iván Z</span>
     </a>
     <ul class="nav-links">
       <li><a href="{{ home }}#sobre-mi" data-scroll>Sobre mí</a></li>
-      <li><a href="{{ home }}#aplicaciones" data-scroll>Aplicaciones</a></li>
+      <li><a href="{{ home }}#proyectos" data-scroll>Proyectos</a></li>
+      <li><a href="{{ home }}#aplicaciones" data-scroll>Herramientas</a></li>
       <li><a href="{{ home }}#apuntes" data-scroll>Apuntes</a></li>
-      <li><a class="btn btn-primary" href="{{ home }}#descargar" data-scroll>Descargar ZGuard</a></li>
+      <li><a class="btn btn-primary" href="#contacto" data-scroll>Contactar</a></li>
     </ul>
     <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Cambiar a modo oscuro" title="Modo oscuro">
       <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -18,11 +19,12 @@
     <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
   </nav>
 </header>
-<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true" inert>
   <ul>
     <li><a href="{{ home }}#sobre-mi" data-scroll>Sobre mí</a></li>
-    <li><a href="{{ home }}#aplicaciones" data-scroll>Aplicaciones</a></li>
+    <li><a href="{{ home }}#proyectos" data-scroll>Proyectos</a></li>
+    <li><a href="{{ home }}#aplicaciones" data-scroll>Herramientas</a></li>
     <li><a href="{{ home }}#apuntes" data-scroll>Apuntes</a></li>
   </ul>
-  <a class="btn btn-primary mobile-cta" href="{{ home }}#descargar" data-scroll>Descargar ZGuard</a>
+  <a class="btn btn-primary mobile-cta" href="#contacto" data-scroll>Contactar</a>
 </div>

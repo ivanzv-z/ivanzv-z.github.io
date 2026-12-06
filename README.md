@@ -33,6 +33,17 @@ image: /assets/apuntes/nombre-corto/portada.png
 image_alt: Qué se ve en la imagen
 ```
 
+## Añadir una plantilla a «Proyectos»
+
+1. Guarda la captura en `assets/img/proyectos/plantilla-nombre.webp` (1200x750).
+2. Edita `_data/plantillas.yml`, copia un bloque y cambia `slug` (el mismo `nombre` del archivo), `nombre`, `sector` y `alt`.
+
+Las capturas de TiendasYa (web, área de cliente y gestor) están en `assets/img/proyectos/` con el prefijo `tiendasya-`.
+
+## Cambiar los datos de contacto
+
+Están en `_config.yml`: `email`, `linkedin`, `fiverr` y `github`. Salen en el pie de todas las páginas.
+
 ## Añadir una app al taller
 
 Edita `_data/taller.yml`, copia un bloque entero y cambia los textos. Se pinta sola en la portada.
@@ -57,6 +68,8 @@ git push
 | `_posts/` | Apuntes publicados |
 | `_drafts/` | Borradores y plantilla (no se publican) |
 | `_data/taller.yml` | Apps "En el taller" |
+| `_data/plantillas.yml` | Plantillas de la sección Proyectos |
+| `_data/insignias.yml` | Insignias de Credly |
 | `_layouts/` | Plantilla general y de artículo |
 | `_includes/` | Menú, pie y piezas comunes |
 | `assets/css/site.css` | Estilos |
