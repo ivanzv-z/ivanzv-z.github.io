@@ -217,31 +217,23 @@ CA      generada en local</div>
     </div>
   </section>
 
-  <!-- Reseñas -->
+  <!-- Reseñas: van a la ficha de Google de TiendasYa -->
   <section class="section" id="resenas" style="padding-top:0">
     <div class="sec-head">
       <h2 class="h-section reveal-lines" style="max-width:12ch" data-split>Reseñas.</h2>
-      <p class="sec-aside fade-up">¿Hemos trabajado juntos o has usado mis herramientas? Cuéntalo.</p>
+      <p class="sec-aside fade-up">¿Hemos trabajado juntos? Tu opinión ayuda a que otros negocios confíen en TiendasYa.</p>
     </div>
-    {%- if site.data.resenas and site.data.resenas.size > 0 %}
-    <ul class="resenas">
-      {%- for r in site.data.resenas %}
-      <li class="fade-up"{% cycle '', ' style="--d:90ms"' %}>
-        <blockquote class="resena">
-          <p class="resena-texto">{{ r.texto }}</p>
-          <footer><b>{{ r.nombre }}</b>{% if r.sobre %} <span>{{ r.sobre }}</span>{% endif %}<span class="resena-nota" aria-label="{{ r.nota }} de 5">{% for i in (1..5) %}<i class="{% if i <= r.nota %}on{% endif %}"></i>{% endfor %}</span></footer>
-        </blockquote>
-      </li>
-      {%- endfor %}
-    </ul>
-    {%- else %}
-    <p class="resenas-vacio fade-up">Todavía no hay reseñas publicadas. La primera puede ser la tuya.</p>
-    {%- endif %}
+    {%- if site.google_resena != "" and site.google_resena %}
+    <p class="resenas-vacio fade-up">Las reseñas de TiendasYa están en Google, donde cualquiera puede comprobar que son de clientes reales.</p>
     <div class="resenas-cta fade-up">
-      <a class="btn btn-coral" href="{{ site.resena_form }}" target="_blank" rel="noopener noreferrer">Dejar una reseña {% include arrow.html %}</a>
-      <a class="btn btn-ghost" href="mailto:{{ site.email }}?subject=Rese%C3%B1a%20para%20Iv%C3%A1n%20Z">Enviarla por email</a>
+      <a class="btn btn-coral" href="{{ site.google_resena }}" target="_blank" rel="noopener noreferrer">Dejar una reseña en Google {% include arrow.html %}</a>
+      {%- if site.google_ficha != "" and site.google_ficha %}
+      <a class="btn btn-ghost" href="{{ site.google_ficha }}" target="_blank" rel="noopener noreferrer">Ver las reseñas {% include arrow.html %}</a>
+      {%- endif %}
     </div>
-    <p class="resenas-nota fade-up">El formulario está en GitHub y necesita una cuenta. Si no tienes, mándala por email. Reviso cada reseña antes de publicarla para que solo salgan las de personas reales.</p>
+    {%- else %}
+    <p class="resenas-vacio fade-up">Muy pronto podrás dejar tu reseña de TiendasYa en Google.</p>
+    {%- endif %}
   </section>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>

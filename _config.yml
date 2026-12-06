@@ -15,8 +15,12 @@ github: https://github.com/ivanzv-z
 email: iazv.ivan@gmail.com
 linkedin: https://www.linkedin.com/in/i-zubizarreta
 fiverr: https://www.fiverr.com/ivanzubizarreta
-# Formulario para dejar reseñas (issue de GitHub con plantilla)
-resena_form: https://github.com/ivanzv-z/ivanzv-z.github.io/issues/new?template=resena.yml
+# Reseñas: ficha de Google de TiendasYa.
+#   google_resena: enlace "Pedir reseñas" del Perfil de Empresa (abre directamente el formulario de reseña).
+#   google_ficha:  enlace a la ficha en Google Maps (para ver las reseñas). Opcional.
+# Mientras estén vacíos, la web dice "Muy pronto" y no enseña botones.
+google_resena: ""
+google_ficha: ""
 zintercept_repo: https://github.com/ivanzv-z/zintercept
 zintercept_win: https://github.com/ivanzv-z/zintercept/releases/latest/download/ZIntercept-Setup-x64.exe
 zintercept_deb: https://github.com/ivanzv-z/zintercept/releases/latest/download/zintercept-amd64.deb

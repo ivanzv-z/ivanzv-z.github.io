@@ -37,9 +37,9 @@ image_alt: Qué se ve en la imagen
 
 Están en `_config.yml`: `email`, `linkedin`, `fiverr` y `github`. Salen en el pie de todas las páginas.
 
-## Publicar una reseña
+## Reseñas
 
-Cuando alguien deja una reseña (issue en GitHub con la etiqueta «reseña» o por email), cópiala en `_data/resenas.yml` siguiendo el ejemplo del propio archivo. Solo reseñas reales y con permiso.
+Las reseñas van a la ficha de Google de TiendasYa. Cuando la tengas, pega en `_config.yml` el enlace para pedir reseñas en `google_resena` (y, si quieres, el de la ficha en `google_ficha`). Hasta entonces la web dice «Muy pronto».
 
 ## Cambiar el enlace de descarga de ZIntercept
 
@@ -62,7 +62,6 @@ git push
 | `blog/` | Página con todas las entradas |
 | `apuntes/` | Redirecciones de las direcciones antiguas |
 | `_drafts/` | Borradores y plantilla (no se publican) |
-| `_data/resenas.yml` | Reseñas publicadas |
 | `_data/insignias.yml` | Insignias de Credly |
 | `_layouts/` | Plantilla general y de artículo |
 | `_includes/` | Menú, pie y piezas comunes |
