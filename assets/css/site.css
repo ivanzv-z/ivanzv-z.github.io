@@ -559,9 +559,13 @@ body.from-app .hero-top{padding-top:3rem}
 .resenas-cta{margin-top:2.5rem;display:flex;flex-wrap:wrap;gap:.75rem}
 .resenas-nota{margin-top:1.25rem;max-width:56ch;font-size:var(--fs-small);line-height:1.6;color:var(--muted)}
 
-/* Portada: foto de Iván */
-.portrait-foto{background:#c9cdd6}
-.portrait-foto img{transform:none;object-position:50% 30%}
+/* Portada: foto de Iván recortada, sin marco. Queda detrás del nombre, como si asomara por encima de las letras */
+.portrait-wrap:has(.portrait-foto){z-index:calc(var(--z-name) - 1);width:clamp(14rem,42vh,28rem);margin-bottom:calc(var(--fs-name) * -.12)}
+@media (max-width:640px){.portrait-wrap:has(.portrait-foto){width:72vw}}
+.portrait-foto{aspect-ratio:800/780;border-radius:0;overflow:visible;background:none;box-shadow:none}
+:root[data-theme="dark"] .portrait-foto{box-shadow:none}
+.portrait-foto img{transform:none;object-fit:contain;object-position:50% 100%;
+  -webkit-mask-image:linear-gradient(to bottom,#000 80%,transparent 100%);mask-image:linear-gradient(to bottom,#000 80%,transparent 100%)}
 
 /* ---------- Capturas de las apps ---------- */
 .app-shots{display:flex;flex-direction:column;gap:1rem}
