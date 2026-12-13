@@ -5,7 +5,7 @@
             <time datetime="{{ p.date | date: '%Y-%m-%d' }}">{% include fecha.html fecha=p.date %}</time>
             <span class="note-cat">{{ p.categoria | default: 'Seguridad' }}{% if p.serie %} · Nº {{ p.serie }}{% endif %}</span>
             {%- if p.thumb %}
-            <img class="note-thumb" src="{{ p.thumb | relative_url }}" alt="" loading="lazy" width="180" height="320">
+            <img class="note-thumb" src="{{ p.thumb | relative_url }}" alt="" loading="lazy" width="270" height="360">
             {%- endif %}
           </div>
           <div>
