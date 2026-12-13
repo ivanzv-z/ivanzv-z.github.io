@@ -34,6 +34,8 @@ body_class: article-page
 {{ content }}
   </div>
 
+  {% include sigue-leyendo.html %}
+
   <nav class="article-nav" aria-label="Más entradas del blog">
     {%- if page.previous %}
     <a class="article-nav-link prev" href="{{ page.previous.url | relative_url }}">

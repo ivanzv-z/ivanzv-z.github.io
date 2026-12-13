@@ -1,0 +1,26 @@
+{%- comment -%}
+  Al final de cada entrada: 3 recomendaciones del mismo tema (las más recientes),
+  completadas con el resto del blog si el tema tiene menos de 3, y un paso a la acción.
+{%- endcomment -%}
+{%- assign cat = page.categoria | default: 'Seguridad' -%}
+{%- assign mismas = site.posts | where_exp: 'p', 'p.url != page.url' | where_exp: 'p', 'p.categoria == cat' -%}
+{%- assign otras = site.posts | where_exp: 'p', 'p.url != page.url' | where_exp: 'p', 'p.categoria != cat' -%}
+{%- assign recomendadas = mismas | slice: 0, 3 -%}
+{%- assign faltan = 3 | minus: recomendadas.size -%}
+{%- if faltan > 0 -%}{%- assign extra = otras | slice: 0, faltan -%}{%- assign recomendadas = recomendadas | concat: extra -%}{%- endif -%}
+<section class="sigue" aria-labelledby="sigue-titulo">
+  <h2 class="sigue-titulo" id="sigue-titulo">{% if cat == 'Estafas' %}Más estafas que te pueden llegar{% else %}Sigue leyendo{% endif %}</h2>
+  <ol class="notes sigue-lista">
+    {%- for post in recomendadas %}
+    {%- include entrada.html post=post %}
+    {%- endfor %}
+  </ol>
+  <div class="sigue-cta">
+    <a class="btn btn-primary" href="{{ '/blog/' | relative_url }}?tema={{ cat | slugify }}">{% if cat == 'Estafas' %}Ver todas las estafas{% else %}Más de {{ cat }}{% endif %} {% include arrow.html %}</a>
+    {%- if cat == 'Estafas' %}
+    <a class="btn btn-ghost" href="https://www.instagram.com/ivanzv_z/">Una nueva cada día en Instagram</a>
+    {%- else %}
+    <a class="btn btn-ghost" href="{{ '/blog/' | relative_url }}">Todo el blog</a>
+    {%- endif %}
+  </div>
+</section>
