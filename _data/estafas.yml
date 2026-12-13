@@ -1,0 +1,57 @@
+# La estafa del día: un episodio por entrada, el más reciente arriba en la página.
+- n: 16
+  fecha: 2026-12-16
+  titulo: El décimo que nunca llega
+  canal: Webs y redes
+  como: Te venden un décimo de Navidad por internet, pagas con tarjeta y como mucho te llega una foto de un décimo que no es tuyo. Después del sorteo, otro mensaje dice que te ha tocado y que pagues a Hacienda para cobrar.
+  hacer:
+    - Compra en una administración o en la web oficial de Loterías.
+    - Hacienda no pide pagos para cobrar un premio. Los premios ya tributan solos.
+- n: 15
+  fecha: 2026-12-16
+  titulo: Tu madre te pide dinero por WhatsApp
+  canal: WhatsApp
+  como: Te escribe desde su número de siempre, en vuestro chat, y te pide dinero urgente. Le han robado la cuenta por un fallo de los iPhone sin actualizar, sin que pulsara nada. Escriben desde otro dispositivo y borran los mensajes.
+  hacer:
+    - Si alguien te pide dinero por WhatsApp, llámale antes y escucha su voz.
+    - Actualiza el móvil, revisa los dispositivos vinculados y activa la verificación en dos pasos.
+- n: 14
+  fecha: 2026-12-16
+  titulo: La llamada del falso banco
+  canal: SMS y llamada
+  como: Te llega un SMS de una transferencia de mil euros que no has hecho y te llama un «agente de guardia». Te mete prisa para pararla y al final un empleado va a por tu tarjeta.
+  hacer:
+    - Tu banco no te llama con prisas por una transferencia ni manda a nadie a por tu tarjeta.
+    - Cuelga y llama tú al número que viene en tu tarjeta.
+- n: 13
+  fecha: 2026-12-15
+  titulo: La multa falsa de la DGT
+  canal: SMS
+  como: Un SMS dice que tienes una multa sin pagar que sube si no la pagas en 24 horas, con un enlace para pagar. La DGT no avisa de multas por SMS.
+  hacer:
+    - No pulses el enlace.
+    - Las multas de verdad llegan por correo postal o a la Dirección Electrónica Vial. Compruébalo tú en la app oficial de la DGT.
+- n: 12
+  fecha: 2026-12-15
+  titulo: El Bizum que te llega por error
+  canal: Bizum
+  como: Recibes un Bizum de un desconocido que luego te pide que se lo devuelvas. El dinero suele salir de una tarjeta robada o una cuenta hackeada, y el banco anula la operación. Si ya lo habías devuelto, pagas dos veces.
+  hacer:
+    - No devuelvas nada por tu cuenta.
+    - Llama a tu banco y que lo gestione él.
+- n: 11
+  fecha: 2026-12-14
+  titulo: El SMS de Correos de 1,99 €
+  canal: SMS
+  como: Tu paquete está retenido y tienes que pagar 1,99 euros en un enlace. La web es igualita a la de Correos, pero lo que buscan es tu tarjeta.
+  hacer:
+    - Correos no te pide dinero por SMS con un enlace.
+    - Si esperas un paquete, búscalo tú en la web o en la app oficial.
+- n: 10
+  fecha: 2026-12-14
+  titulo: El Bizum que pagas tú
+  canal: Bizum
+  como: Vendes algo y el comprador dice que ya te ha mandado el Bizum. Te llega una notificación para «aceptar», pero es una solicitud de dinero. Si aceptas, pagas tú.
+  hacer:
+    - Para recibir un Bizum nunca tienes que aceptar nada.
+    - Si te piden confirmar, estás pagando tú. Ante la duda, no aceptes.
