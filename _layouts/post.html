@@ -36,20 +36,6 @@ body_class: article-page
 
   {% include sigue-leyendo.html %}
 
-  <nav class="article-nav" aria-label="Más entradas del blog">
-    {%- if page.previous %}
-    <a class="article-nav-link prev" href="{{ page.previous.url | relative_url }}">
-      <span>Anterior</span>
-      <strong>{{ page.previous.title }}</strong>
-    </a>
-    {%- else %}<span></span>{%- endif %}
-    {%- if page.next %}
-    <a class="article-nav-link next" href="{{ page.next.url | relative_url }}">
-      <span>Siguiente</span>
-      <strong>{{ page.next.title }}</strong>
-    </a>
-    {%- endif %}
-  </nav>
 </article>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>

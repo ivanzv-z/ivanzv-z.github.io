@@ -1,0 +1,2 @@
+{%- comment -%}Imagen 3:4 de una entrada: la portada del reel (estafas) o la generada para la nota.{%- endcomment -%}
+{%- if include.post.thumb -%}{{ include.post.thumb | relative_url }}{%- else -%}{{ '/assets/img/blog/' | append: include.post.slug | append: '.jpg' | relative_url }}{%- endif -%}

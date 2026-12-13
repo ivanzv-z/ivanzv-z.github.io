@@ -4,9 +4,7 @@
           <div class="note-side">
             <time datetime="{{ p.date | date: '%Y-%m-%d' }}">{% include fecha.html fecha=p.date %}</time>
             <span class="note-cat">{{ p.categoria | default: 'Seguridad' }}{% if p.serie %} · Nº {{ p.serie }}{% endif %}</span>
-            {%- if p.thumb %}
-            <img class="note-thumb" src="{{ p.thumb | relative_url }}" alt="" loading="lazy" width="270" height="360">
-            {%- endif %}
+            <img class="note-thumb" src="{% include portada-entrada.html post=p %}" alt="" loading="lazy" width="270" height="360">
           </div>
           <div>
             <h3>{{ p.title }}</h3>
