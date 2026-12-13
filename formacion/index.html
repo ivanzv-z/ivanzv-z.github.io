@@ -1,0 +1,98 @@
+---
+layout: default
+title: Formación y acreditaciones
+body_class: page formacion-page
+description: Lo que he estudiado, junto al documento que lo acredita. Cada línea se puede comprobar.
+---
+<article class="article formacion">
+  <header class="article-head">
+    <a class="back" href="{{ '/' | relative_url }}#sobre-mi">
+      <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3.5L5.5 8l4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Volver a Sobre mí
+    </a>
+    <h1 class="article-title reveal-lines" data-split>Formación.</h1>
+    <p class="article-lead fade-up" style="--d:120ms">A la izquierda, lo que he estudiado. A la derecha, el documento que lo demuestra. Si algo todavía no tiene papel, lo pone.</p>
+  </header>
+
+  <ol class="acred">
+
+    <li class="acred-fila">
+      <div class="acred-estudio">
+        <span class="acred-fecha">Jun 2026</span>
+        <h2>Máster Profesional en Dirección de Ciberseguridad, Hacking Ético y Seguridad Ofensiva</h2>
+        <p>EIP International Business School · 1.700 horas · 68 ECTS</p>
+        <details class="acred-programa">
+          <summary>Ver las 19 asignaturas</summary>
+          <p><b>Seguridad ofensiva:</b> hacking ético; criptología; seguridad ofensiva; ciberinteligencia y ciberamenazas; investigación en Deep Web y Dark Web; pruebas de seguridad avanzadas (también OT/IoT).</p>
+          <p><b>Seguridad defensiva:</b> arquitectura de ciberseguridad; ciberseguridad y tecnologías disruptivas; estrategia de ciberseguridad; gestión de crisis y ciberresiliencia; gestión de riesgos; gestión y equipos de respuesta ante ciberincidentes (Blue Team); gobierno y gestión de seguridad TI; normativa y legislación en ciberseguridad; seguridad en el desarrollo de software; tecnologías y procesos de identificación, prevención, protección, respuesta y recuperación.</p>
+          <p><b>Transversal:</b> estrategia para una marca personal en ciberseguridad; habilidades directivas; preparación para certificación internacional de inglés. Y el proyecto de fin de máster.</p>
+        </details>
+      </div>
+      <div class="acred-prueba">
+        <span class="acred-estado ok">Certificado de graduación</span>
+        <div class="acred-docs">
+          <figure class="shot"><img src="{{ '/assets/img/acreditaciones/master-certificado.webp' | relative_url }}" alt="Certificado de graduación del máster, anverso" width="1600" height="1131" loading="lazy"><figcaption>Anverso</figcaption></figure>
+          <figure class="shot"><img src="{{ '/assets/img/acreditaciones/master-programa.webp' | relative_url }}" alt="Certificado de graduación del máster, reverso con el programa" width="1600" height="1131" loading="lazy"><figcaption>Reverso: programa</figcaption></figure>
+        </div>
+        <dl class="acred-datos">
+          <dt>Expedido</dt><dd>17/08/2026</dd>
+          <dt>Nº de registro</dt><dd>MDCHESO/EIP_2026_533</dd>
+        </dl>
+        <!-- base 16, UTF-8 -->
+        <p class="acred-nota">El número del DNI está sustituido por un código. Si lo descifras, sabrás de quién es.</p>
+      </div>
+    </li>
+
+    <li class="acred-fila">
+      <div class="acred-estudio">
+        <span class="acred-fecha">Nov 2026</span>
+        <h2>Cursos de Cisco Networking Academy</h2>
+        <p>{% for b in site.data.insignias %}{{ b.nombre }}{% unless forloop.last %}, {% endunless %}{% endfor %}.</p>
+      </div>
+      <div class="acred-prueba">
+        <span class="acred-estado ok">Insignias verificables en Credly</span>
+        <ul class="acred-insignias">
+          {%- for b in site.data.insignias %}
+          <li><a href="https://www.credly.com/badges/{{ b.id }}" target="_blank" rel="noopener noreferrer" aria-label="{{ b.nombre }}. Comprobar en Credly (se abre en otra pestaña)">
+            <img src="{{ '/assets/img/insignias/' | append: b.img | relative_url }}" alt="" width="240" height="240" loading="lazy">
+            <span>{{ b.nombre }} {% include arrow.html %}</span>
+          </a></li>
+          {%- endfor %}
+        </ul>
+        <p class="acred-nota">Cada insignia abre su página en Credly, la plataforma que usa Cisco para emitirlas. Ahí se ve a nombre de quién está y cuándo se emitió.</p>
+      </div>
+    </li>
+
+    <li class="acred-fila">
+      <div class="acred-estudio">
+        <span class="acred-fecha">2025 – hoy</span>
+        <h2>Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR)</h2>
+        <p>CEAC FP</p>
+      </div>
+      <div class="acred-prueba">
+        <span class="acred-estado curso">En curso</span>
+        <p class="acred-nota">Todavía lo estoy cursando, así que no hay título. Lo subiré aquí cuando lo tenga.</p>
+      </div>
+    </li>
+
+    <li class="acred-fila">
+      <div class="acred-estudio">
+        <span class="acred-fecha">2022 – 2024</span>
+        <h2>Técnico en Sistemas Microinformáticos y Redes (SMR)</h2>
+        <p>IES Palomeras Vallecas</p>
+      </div>
+      <div class="acred-prueba">
+        <span class="acred-estado pendiente">Copia pendiente de subir</span>
+        <p class="acred-nota">Terminado. Aún no he digitalizado el título; en cuanto lo tenga escaneado, aparecerá aquí.</p>
+      </div>
+    </li>
+
+  </ol>
+</article>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+  <button class="lightbox-close" type="button" aria-label="Cerrar imagen">
+    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </button>
+  <img alt="">
+</div>

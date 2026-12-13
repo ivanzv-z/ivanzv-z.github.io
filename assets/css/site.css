@@ -595,3 +595,36 @@ body.from-app .hero-top{padding-top:3rem}
 .app-shots .shot img{aspect-ratio:16/10;object-position:left top}
 .app-nota{font-size:var(--fs-small);color:var(--muted)}
 @media (min-width:1024px){.flag--rev .app-shots{order:2}.flag--rev .flag-body{order:1}.flag .app-shots{align-self:center}}
+
+/* ---------- Formación y acreditaciones ---------- */
+.acred{max-width:64rem;margin:4rem auto 0;border-top:1px solid var(--line)}
+.acred-fila{display:grid;grid-template-columns:1fr;gap:1.75rem;padding:2.5rem 0;border-bottom:1px solid var(--line)}
+@media (min-width:900px){.acred-fila{grid-template-columns:5fr 6fr;gap:3.5rem}}
+.acred-fecha{font-family:var(--font-mono);font-size:var(--fs-small);text-transform:uppercase;letter-spacing:.14em;color:var(--accent-ink);font-weight:600}
+.acred-estudio h2{margin-top:.6rem;font-size:1.35rem;font-weight:600;line-height:1.25}
+.acred-estudio>p{margin-top:.5rem;color:var(--muted)}
+.acred-programa{margin-top:1.25rem;font-size:.95rem;color:var(--muted)}
+.acred-programa summary{cursor:pointer;font-weight:600;color:var(--accent-ink);width:max-content;max-width:100%}
+.acred-programa p{margin-top:.75rem;line-height:1.55}
+.acred-programa b{color:var(--ink,inherit);font-weight:600}
+.acred-estado{display:inline-block;font-size:var(--fs-small);font-weight:600;text-transform:uppercase;letter-spacing:.12em;padding:.35rem .7rem;border-radius:var(--radius);box-shadow:inset 0 0 0 1px currentColor}
+.acred-estado.ok{color:var(--accent-ink)}
+.acred-estado.curso{color:var(--coral-ink)}
+.acred-estado.pendiente{color:var(--muted)}
+.acred-docs{margin-top:1.25rem;display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+.acred-docs img{width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;cursor:zoom-in}
+.acred-docs figcaption{margin-top:.4rem;font-size:var(--fs-small);color:var(--muted)}
+.acred-datos{margin-top:1.25rem;display:grid;grid-template-columns:max-content 1fr;gap:.35rem 1.25rem;font-size:.95rem}
+.acred-datos dt{color:var(--muted)}
+.acred-datos dd{font-family:var(--font-mono);font-size:.9rem;overflow-wrap:anywhere}
+.acred-nota{margin-top:1rem;font-size:.95rem;line-height:1.55;color:var(--muted);max-width:48ch}
+.acred-insignias{margin-top:1.25rem;display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem}
+.acred-insignias a{display:flex;flex-direction:column;gap:.6rem;padding:.9rem;border-radius:var(--radius);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);font-size:.9rem;font-weight:600;line-height:1.25;transition:box-shadow .2s ease}
+.acred-insignias img{width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.acred-insignias svg{width:.75rem;height:.75rem;vertical-align:middle}
+@media (hover:hover){.acred-insignias a:hover{box-shadow:inset 0 0 0 1px var(--accent)}}
+.acred-insignias a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (max-width:520px){.acred-insignias{grid-template-columns:1fr 1fr}}
+.trayecto-link{display:inline-flex;align-items:center;gap:.45rem;margin-top:1.25rem;font-size:var(--fs-small);font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--accent-ink)}
+.trayecto-link svg{width:.8rem;height:.8rem;transition:transform .25s var(--ease-out)}
+@media (hover:hover){.trayecto-link:hover svg{transform:translate(2px,-2px)}}
