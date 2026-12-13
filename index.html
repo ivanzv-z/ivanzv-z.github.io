@@ -204,7 +204,8 @@ preloader: true
       <p class="sec-aside fade-up">Seguridad, webs y Linux explicados para que se entiendan a la primera.</p>
     </div>
     <ol class="notes">
-      {%- for post in site.posts limit: 6 %}
+      {%- assign notas = site.posts | where_exp: 'p', 'p.categoria != "Estafas"' -%}
+      {%- for post in notas limit: 6 %}
       {%- include entrada.html post=post %}
       {%- endfor %}
     </ol>

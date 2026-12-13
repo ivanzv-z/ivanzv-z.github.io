@@ -53,3 +53,6 @@ include:
 exclude:
   - README.md
   - .gitignore
+
+# Publica también las entradas con fecha futura (episodios de La estafa del día ya programados).
+future: true

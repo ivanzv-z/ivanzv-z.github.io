@@ -266,7 +266,14 @@ if (filtros.length && lista) {
     filtros.forEach(b => b.setAttribute("aria-pressed", b.dataset.f === f ? "true" : "false"));
     $$("li", lista).forEach(li => { li.hidden = f !== "todo" && li.dataset.cat !== f; });
   };
-  filtros.forEach(b => b.addEventListener("click", () => aplicar(b.dataset.f)));
+  filtros.forEach(b => b.addEventListener("click", () => {
+    aplicar(b.dataset.f);
+    const u = new URL(location.href);
+    if (b.dataset.f === "todo") u.searchParams.delete("tema"); else u.searchParams.set("tema", b.dataset.f);
+    history.replaceState(null, "", u);
+  }));
+  const tema = new URLSearchParams(location.search).get("tema");
+  if (tema && filtros.some(b => b.dataset.f === tema)) aplicar(tema);
 }
 
 /* Bloques de código desplazables: que se puedan recorrer con el teclado */

@@ -1,57 +1,176 @@
-# La estafa del día: un episodio por entrada, el más reciente arriba en la página.
+- n: 22
+  fecha: 2026-12-18
+  hora: '20:00'
+  slug: 22_sms_llama_banco
+  video: 22-sms-llama-banco.mp4
+  titulo: El SMS de tu banco que te pide que llames
+  canal: SMS y llamada
+  como: 'Horas después de reservar un viaje, un SMS que parece de tu banco dice que debes 3.000 € y trae un número para «regularizarlo». No hay enlace: llamas tú, y por eso te fías más.'
+  hacer:
+  - Tu banco no te pide por SMS que llames a un número.
+  - No llames a ese número. Llama al de tu tarjeta o mira la app de tu banco.
+  fuentes:
+  - - 'Menorca.info: aviso de la Policía Nacional sobre el SMS tras reservar un viaje'
+    - https://www.menorca.info/actualidad/dudas-respuestas/2026/06/07/2639723/aviso-urgente-policia-nacional-llega-este-sms-justo-tras-reservar-viaje-banco.html
+- n: 21
+  fecha: 2026-12-18
+  hora: '17:30'
+  slug: 21_carpeta_ciudadana
+  video: 21-carpeta-ciudadana.mp4
+  titulo: Los 552,97 € de Mi Carpeta Ciudadana
+  canal: Correo
+  como: Un correo de una falsa Mi Carpeta Ciudadana dice que tienes un ingreso de 552,97 € a tu favor. Cita leyes y un número de expediente, y la web a la que lleva pide tu DNI, tu cuenta del banco y la contraseña de tu banca online.
+  hacer:
+  - La administración escribe desde dominios .gob.es y en un trámite de verdad te identificas con Cl@ve, certificado o DNI electrónico.
+  - Si ya metiste datos, llama a tu banco cuanto antes.
+  fuentes:
+  - - 'INCIBE: Mi Carpeta Ciudadana no está enviando notificaciones de ingresos'
+    - https://www.incibe.es/ciudadania/avisos/mi-carpeta-ciudadana-no-esta-enviando-notificaciones-los-ciudadanos-para-recibir
+- n: 20
+  fecha: 2026-12-18
+  hora: '14:30'
+  slug: 20_paquete_no_pedido
+  video: 20-paquete-no-pedido.mp4
+  titulo: El paquete que no has pedido
+  canal: Paquetería
+  como: 'Te llega un paquete barato sin remitente claro. Es brushing: usan tus datos, robados de alguna filtración, para fingir ventas y reseñas en tiendas falsas. A veces trae un código QR que puede instalar algo que roba tus contraseñas, y después llama una falsa mensajería pidiendo datos o un pago.'
+  hacer:
+  - Si no lo esperabas, no lo abras. Si ya lo abriste, no escanees el QR.
+  - Revisa tus cuentas de compras y cambia la contraseña.
+  fuentes:
+  - - 'Última Hora: la Policía Nacional advierte del paquete que no has pedido'
+    - https://www.ultimahora.es/xaloc/dudas-respuestas/2026/03/23/2588589/llega-paquete-has-pedido-error-policia-nacional-advierte-nueva-estafa.html
+- n: 19
+  fecha: 2026-12-17
+  hora: '20:00'
+  slug: 19_tienda_falsa
+  video: 19-tienda-falsa.mp4
+  titulo: La tienda de Navidad que no existe
+  canal: Webs
+  como: Una web vende lo que buscas a mitad de precio. Pagas y el pedido nunca llega, o llega una copia. No tiene dirección, ni empresa, ni condiciones de compra, y te mete prisa. El candado del navegador no significa que sea de fiar.
+  hacer:
+  - Antes de pagar, busca el nombre de la tienda.
+  - Paga con tarjeta virtual o con protección al comprador. Nunca por transferencia.
+  fuentes:
+  - - 'Qué!: repunte de estafas en compras online esta Navidad'
+    - https://www.que.es/2026/12/08/estafas-compras-online-navidad-2/
+- n: 18
+  fecha: 2026-12-17
+  hora: '17:30'
+  slug: 18_corte_luz_sms
+  video: 18-corte-luz-sms.mp4
+  titulo: El SMS que te corta la luz en 12 horas
+  canal: SMS
+  como: Un SMS avisa de una factura sin pagar o de un fallo en tu contador y amenaza con cortarte la luz en 12 horas. Te pide pagar en un enlace o contestar OK para que te llamen.
+  hacer:
+  - Un corte de verdad llega con avisos formales, con fecha y con margen, no con un SMS de 12 horas.
+  - No pulses ni contestes. Entra tú en tu área de cliente o llama al número de tu factura.
+  fuentes:
+  - - 'Selectra: el SMS falso de factura de luz pendiente'
+    - https://selectra.es/energia/noticias/sms-falso-2026-factura-luz-pendiente
+- n: 17
+  fecha: 2026-12-17
+  hora: '14:30'
+  slug: 17_llamada_luz
+  video: 17-llamada-luz.mp4
+  titulo: La llamada que te baja la luz
+  canal: Llamada
+  como: Te llaman de una compañía «asociada» a la tuya con un descuento enorme en la factura de la luz. Si aceptas, te llama su «departamento jurídico», graba tu sí y te pide la cuenta del banco. Con eso te pueden cambiar de compañía sin que te enteres.
+  hacer:
+  - Desde febrero de 2026, las llamadas comerciales que no has pedido están prohibidas en España.
+  - Cuelga y mira tú la factura en la app de tu compañía.
+  fuentes:
+  - - 'Endesa: más del 90 % de los teléfonos comprobados son sospechosos'
+    - https://www.endesa.com/es/prensa/sala-de-prensa/noticias/sector-energetico/telefonos-comprueban-clientes-buscador-sospechosos-fraude-comercial
+  - - 'Endesa: denunciar una estafa telefónica de luz paso a paso'
+    - https://www.endesa.com/es/blog/blog-de-endesa/luz/denunciar-estafa-telefonica-luz-paso-a-paso
 - n: 16
   fecha: 2026-12-16
   titulo: El décimo que nunca llega
   canal: Webs y redes
   como: Te venden un décimo de Navidad por internet, pagas con tarjeta y como mucho te llega una foto de un décimo que no es tuyo. Después del sorteo, otro mensaje dice que te ha tocado y que pagues a Hacienda para cobrar.
   hacer:
-    - Compra en una administración o en la web oficial de Loterías.
-    - Hacienda no pide pagos para cobrar un premio. Los premios ya tributan solos.
+  - Compra en una administración o en la web oficial de Loterías.
+  - Hacienda no pide pagos para cobrar un premio. Los premios ya tributan solos.
+  hora: '20:00'
+  slug: 16_decimo_online
+  video: 16-decimo-online.mp4
+  fuentes:
+  - - 'Lotería de Navidad 2026: cómo comprobar si un décimo es falso'
+    - https://www.democrata.es/sorteos/loteria-navidad-2026-comprobar-decimo-falso-estafas/
+  - - 'Loterías y Apuestas del Estado: aviso sobre estafas'
+    - https://www.loteriasyapuestas.es/es/aviso-sobre-estafas-por-suplantacion-de-identidad-de-loterias-y-apuestas-del-estado
 - n: 15
   fecha: 2026-12-16
   titulo: Tu madre te pide dinero por WhatsApp
   canal: WhatsApp
   como: Te escribe desde su número de siempre, en vuestro chat, y te pide dinero urgente. Le han robado la cuenta por un fallo de los iPhone sin actualizar, sin que pulsara nada. Escriben desde otro dispositivo y borran los mensajes.
   hacer:
-    - Si alguien te pide dinero por WhatsApp, llámale antes y escucha su voz.
-    - Actualiza el móvil, revisa los dispositivos vinculados y activa la verificación en dos pasos.
+  - Si alguien te pide dinero por WhatsApp, llámale antes y escucha su voz.
+  - Actualiza el móvil, revisa los dispositivos vinculados y activa la verificación en dos pasos.
+  hora: '17:30'
+  slug: 15_whatsapp_madre
+  video: 15-whatsapp-madre.mp4
+  fuentes:
+  - - 'OCU: nueva estafa a través de WhatsApp'
+    - https://www.ocu.org/tecnologia/ciberseguridad/noticias/whatsapp-estafa-hackeo-cuentas
 - n: 14
   fecha: 2026-12-16
   titulo: La llamada del falso banco
   canal: SMS y llamada
   como: Te llega un SMS de una transferencia de mil euros que no has hecho y te llama un «agente de guardia». Te mete prisa para pararla y al final un empleado va a por tu tarjeta.
   hacer:
-    - Tu banco no te llama con prisas por una transferencia ni manda a nadie a por tu tarjeta.
-    - Cuelga y llama tú al número que viene en tu tarjeta.
+  - Tu banco no te llama con prisas por una transferencia ni manda a nadie a por tu tarjeta.
+  - Cuelga y llama tú al número que viene en tu tarjeta.
+  hora: '14:30'
+  slug: 14_falso_banco
+  video: 14-falso-banco.mp4
+  fuentes:
+  - - 'Maldita.es: suplantan a los bancos para avisar de una falsa transferencia'
+    - https://maldita.es/prebunking/20261209/el-cargo-se-hara-efectivo-al-finalizar-esta-llamada-como-los-timadores-suplantan-a-los-bancos-para-avisarte-de-una-falsa-transferencia-y-conseguir-tus-datos/
+  - - 'Ministerio del Interior: 43 detenidos por simular ser el antifraude de los bancos'
+    - https://www.interior.gob.es/opencms/eu/detalle/articulo/La-Policia-Nacional-detiene-a-43-personas-por-estafar-a-clientes-de-bancos-tras-simular-ser-el-departamento-antifraude-de-sus-entidades/
 - n: 13
   fecha: 2026-12-15
   titulo: La multa falsa de la DGT
   canal: SMS
   como: Un SMS dice que tienes una multa sin pagar que sube si no la pagas en 24 horas, con un enlace para pagar. La DGT no avisa de multas por SMS.
   hacer:
-    - No pulses el enlace.
-    - Las multas de verdad llegan por correo postal o a la Dirección Electrónica Vial. Compruébalo tú en la app oficial de la DGT.
+  - No pulses el enlace.
+  - Las multas de verdad llegan por correo postal o a la Dirección Electrónica Vial. Compruébalo tú en la app oficial de la DGT.
+  hora: '17:30'
+  slug: 13_multa_dgt
+  video: 13-multa-dgt.mp4
 - n: 12
   fecha: 2026-12-15
   titulo: El Bizum que te llega por error
   canal: Bizum
   como: Recibes un Bizum de un desconocido que luego te pide que se lo devuelvas. El dinero suele salir de una tarjeta robada o una cuenta hackeada, y el banco anula la operación. Si ya lo habías devuelto, pagas dos veces.
   hacer:
-    - No devuelvas nada por tu cuenta.
-    - Llama a tu banco y que lo gestione él.
+  - No devuelvas nada por tu cuenta.
+  - Llama a tu banco y que lo gestione él.
+  hora: '14:30'
+  slug: 12_bizum_error
+  video: 12-bizum-error.mp4
 - n: 11
   fecha: 2026-12-14
   titulo: El SMS de Correos de 1,99 €
   canal: SMS
   como: Tu paquete está retenido y tienes que pagar 1,99 euros en un enlace. La web es igualita a la de Correos, pero lo que buscan es tu tarjeta.
   hacer:
-    - Correos no te pide dinero por SMS con un enlace.
-    - Si esperas un paquete, búscalo tú en la web o en la app oficial.
+  - Correos no te pide dinero por SMS con un enlace.
+  - Si esperas un paquete, búscalo tú en la web o en la app oficial.
+  hora: '17:30'
+  slug: 11_sms_correos
+  video: 11-sms-correos.mp4
 - n: 10
   fecha: 2026-12-14
   titulo: El Bizum que pagas tú
   canal: Bizum
   como: Vendes algo y el comprador dice que ya te ha mandado el Bizum. Te llega una notificación para «aceptar», pero es una solicitud de dinero. Si aceptas, pagas tú.
   hacer:
-    - Para recibir un Bizum nunca tienes que aceptar nada.
-    - Si te piden confirmar, estás pagando tú. Ante la duda, no aceptes.
+  - Para recibir un Bizum nunca tienes que aceptar nada.
+  - Si te piden confirmar, estás pagando tú. Ante la duda, no aceptes.
+  hora: '14:30'
+  slug: 10_bizum_inverso
+  video: 10-bizum-inverso.mp4

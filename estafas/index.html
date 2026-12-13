@@ -1,44 +1,15 @@
 ---
-layout: default
-title: La estafa del día
-body_class: page blog-page
-description: Las estafas que están llegando a los móviles en España, una por día, con lo que tienes que hacer en cada una. La serie de reels de Iván Z en Instagram.
+layout: null
+permalink: /estafas/
 ---
-<style>
-  .estafa-hacer{margin-top:1rem;padding-left:1.1rem;max-width:64ch}
-  .estafa-hacer li{margin-top:.35rem;color:var(--text)}
-  .estafa-hacer li::marker{color:var(--coral)}
-  .estafa-label{display:block;margin-top:1.1rem;font-size:var(--fs-small);font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:var(--accent-ink)}
-  .estafa-n{font-family:var(--font-mono);font-size:var(--fs-small);color:var(--coral-ink);font-weight:600}
-  .estafas-ig{margin-top:1.5rem}
-</style>
-<section class="article blog-index">
-  <header class="blog-head">
-    <h1 class="article-title reveal-lines" data-split>La estafa del día.</h1>
-    <p class="article-lead fade-up">Cada día explico en Instagram una estafa que está llegando a los móviles en España: cómo funciona y qué hacer. Aquí las tienes todas, para buscarlas o pasárselas a quien le haga falta.</p>
-    <p class="estafas-ig fade-up"><a class="btn btn-primary" href="https://www.instagram.com/ivanzv_z/">Verlas en Instagram</a></p>
-  </header>
-  <ol class="notes">
-    {%- for e in site.data.estafas %}
-    <li class="fade-up" id="n{{ e.n }}">
-      <article class="note">
-        <div class="note-side">
-          <span class="estafa-n">Nº {{ e.n }}</span>
-          <time datetime="{{ e.fecha | date: '%Y-%m-%d' }}">{% include fecha.html fecha=e.fecha %}</time>
-          <span class="note-cat">{{ e.canal }}</span>
-        </div>
-        <div>
-          <h3>{{ e.titulo }}</h3>
-          <p>{{ e.como }}</p>
-          <span class="estafa-label">Qué hacer</span>
-          <ul class="estafa-hacer">
-            {%- for h in e.hacer %}
-            <li>{{ h }}</li>
-            {%- endfor %}
-          </ul>
-        </div>
-      </article>
-    </li>
-    {%- endfor %}
-  </ol>
-</section>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>La estafa del día | Iván Z</title>
+<meta http-equiv="refresh" content="0; url={{ '/blog/?tema=estafas' | relative_url }}">
+<link rel="canonical" href="{{ '/blog/?tema=estafas' | absolute_url }}">
+<meta name="robots" content="noindex">
+</head>
+<body><p><a href="{{ '/blog/?tema=estafas' | relative_url }}">La estafa del día, en el blog</a></p></body>
+</html>
