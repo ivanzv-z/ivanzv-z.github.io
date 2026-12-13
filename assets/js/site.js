@@ -11,7 +11,7 @@ if (!reduce) {
   try {
     const { default: Lenis } = await Promise.race([
       import("./vendor/lenis.mjs"),
-      new Promise((_, no) => setTimeout(() => no(new Error("timeout")), 2500)),
+      new Promise((_, no) => setTimeout(() => no(new Error("timeout")), 1200)),
     ]);
     lenis = new Lenis({ smoothWheel: true, lerp: .1 });
   } catch (e) { lenis = null; }
@@ -120,7 +120,8 @@ $$(".card").forEach(c => liquid($(".ph", c), c));
 liquid($("#descargar .ph"), $("#descargar .liquid"));
 liquid($("#portrait"), $("#portrait"), 22);
 
-await document.fonts.ready;
+// En algunos navegadores integrados (Instagram) fonts.ready no se resuelve nunca: máx. 1,5 s
+await Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1500))]);
 splitAll();
 fitName();
 

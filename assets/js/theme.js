@@ -17,6 +17,14 @@
       b.title = theme === "dark" ? "Modo claro" : "Modo oscuro";
     }
   }
+  /* Red de seguridad: si a los 3 s el contenido sigue oculto (el script de animaciones
+     no llegó a ejecutarse), se muestra todo sin animación. */
+  setTimeout(function () {
+    var els = document.querySelectorAll(".fade-up:not(.in)"), vh = innerHeight, stuck = false;
+    for (var i = 0; i < els.length; i++) { var r = els[i].getBoundingClientRect(); if (r.top < vh * .8 && r.bottom > 0) { stuck = true; break; } }
+    if (stuck) root.classList.add("sin-animar");
+  }, 3000);
+
   document.addEventListener("DOMContentLoaded", function () {
     paint(root.getAttribute("data-theme"));
     var b = document.getElementById("theme-toggle");
