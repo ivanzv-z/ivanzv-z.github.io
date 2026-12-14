@@ -20,6 +20,21 @@ preloader: true
     </div>
   </aside>
 
+  <!-- Aviso flotante: anuncio de Fiverr (se cierra y no vuelve a salir en ese navegador) -->
+  <aside class="aviso-fiverr" id="aviso-fiverr" hidden aria-label="Mi anuncio en Fiverr">
+    <a class="aviso-fiverr-link" href="{{ site.fiverr_gig }}" target="_blank" rel="noopener noreferrer">
+      <img src="{{ '/assets/img/fiverr-anuncio-320.webp' | relative_url }}" srcset="{{ '/assets/img/fiverr-anuncio-320.webp' | relative_url }} 320w, {{ '/assets/img/fiverr-anuncio-640.webp' | relative_url }} 640w" sizes="7.5rem" width="320" height="192" alt="" loading="lazy">
+      <span class="aviso-fiverr-txt">
+        <b>Ya estoy en Fiverr</b>
+        <span>Tu web en WordPress, rápida y segura, desde {{ site.fiverr_gig_desde }}.</span>
+        <span class="aviso-fiverr-ir">Ver el anuncio {% include arrow.html %}</span>
+      </span>
+    </a>
+    <button class="aviso-fiverr-cerrar" type="button" aria-label="Cerrar aviso de Fiverr">
+      <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </aside>
+
   <!-- Hero -->
   <section class="hero" id="top">
     <div class="hero-top">
@@ -127,7 +142,7 @@ preloader: true
           <li><span>Por dentro</span><span>WordPress con código propio, pagos con Stripe y la seguridad revisada antes de cada versión.</span></li>
         </ul>
         <div class="dl fade-up" style="--d:240ms">
-          <a class="btn btn-coral" href="{{ site.fiverr }}" target="_blank" rel="noopener noreferrer">Encárgame una web {% include arrow.html %}</a>
+          <a class="btn btn-coral" href="{{ site.fiverr_gig }}" target="_blank" rel="noopener noreferrer">Encárgame una web {% include arrow.html %}</a>
         </div>
       </div>
     </article>

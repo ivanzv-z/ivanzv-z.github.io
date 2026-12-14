@@ -212,6 +212,25 @@ if (pl && !seen && !hashTarget) {
   if (hashTarget) requestAnimationFrame(() => goTo(hashTarget, true));
 }
 
+/* ---------- Aviso flotante del anuncio de Fiverr ---------- */
+const aviso = $("#aviso-fiverr");
+if (aviso && !fromApp) {
+  const KEY = "aviso-fiverr-cerrado-v1";
+  let cerrado = false;
+  try { cerrado = localStorage.getItem(KEY) === "1"; } catch (e) {}
+  if (!cerrado) {
+    setTimeout(() => {
+      aviso.hidden = false;
+      requestAnimationFrame(() => requestAnimationFrame(() => aviso.classList.add("in")));
+    }, pl && !seen && !hashTarget ? (reduce ? 1600 : 3400) : 1200);
+    $(".aviso-fiverr-cerrar", aviso).addEventListener("click", () => {
+      try { localStorage.setItem(KEY, "1"); } catch (e) {}
+      aviso.classList.remove("in");
+      setTimeout(() => { aviso.hidden = true; }, reduce ? 0 : 300);
+    });
+  }
+}
+
 /* ---------- Menú móvil y anclas ---------- */
 const burger = $("#burger"), menu = $("#mobile-menu");
 function setMenu(open) {
