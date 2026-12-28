@@ -51,7 +51,7 @@ $$("#roles .line>span, [data-split-raw] .line>span").forEach((s, i) => { s.style
 const io = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
 }), { rootMargin: "0px 0px -12% 0px" });
-const armReveals = () => $$("main .reveal-lines:not(#roles), main .fade-up:not(#hero-desc):not(#hero-ctas)").forEach(el => io.observe(el));
+const armReveals = () => $$("main .reveal-lines:not(#roles), main .fade-up:not(#hero-desc):not(#hero-ctas), main .draw").forEach(el => io.observe(el));
 
 /* ---------- Distorsión líquida (SVG feTurbulence + muelle) ---------- */
 const defs = $("#fx-defs"); let fid = 0;
@@ -113,12 +113,35 @@ addEventListener("resize", fitName);
 
 const track = $("#marquee");
 if (track) {
-  const words = ["Seguridad ofensiva", "Webs a medida", "Pentesting", "WordPress", "PHP", "Python", "Herramientas propias", "Linux"];
-  track.innerHTML = [...words, ...words].map(w => `<span class="marquee-item">${w}</span>`).join("");
+  const words = track.dataset.words ? track.dataset.words.split("|")
+    : ["Seguridad ofensiva", "Webs a medida", "Pentesting", "WordPress", "PHP", "Python", "Herramientas propias", "Linux"];
+  const half = track.dataset.words ? [...words, ...words] : words;
+  track.innerHTML = [...half, ...half].map(w => `<span class="marquee-item">${w}</span>`).join("");
 }
 $$(".card").forEach(c => liquid($(".ph", c), c));
 liquid($("#descargar .ph"), $("#descargar .liquid"));
 liquid($("#portrait"), $("#portrait"), 22);
+
+/* ---------- Formación: nombre letra a letra y foto ---------- */
+const cvName = $("#cv-name"), cvFoto = $("#cv-foto"), cvType = $("#cv-type");
+if (cvName) {
+  const text = cvName.dataset.letters; let i = 0;
+  cvName.setAttribute("aria-label", text); cvName.textContent = "";
+  text.split(" ").forEach(word => {
+    const w = document.createElement("span"); w.className = "w"; w.setAttribute("aria-hidden", "true");
+    [...word].forEach(c => { const s = document.createElement("span"); s.className = "ch"; s.textContent = c; s.style.transitionDelay = (i++ * 45) + "ms"; w.appendChild(s); });
+    i++; cvName.appendChild(w);
+  });
+  const cur = document.createElement("span"); cur.className = "cur"; cur.setAttribute("aria-hidden", "true");
+  cvName.lastElementChild.appendChild(cur);
+}
+liquid($("#cv-img"), cvFoto, 20);
+function cvTypeIn() {
+  if (!cvType || reduce) return;
+  const t = cvType.dataset.type; cvType.textContent = ""; let k = 0;
+  const step = () => { cvType.textContent = t.slice(0, ++k); if (k < t.length) setTimeout(step, 38 + Math.random() * 40); };
+  setTimeout(step, 1100);
+}
 
 // En algunos navegadores integrados (Instagram) fonts.ready no se resuelve nunca: máx. 1,5 s
 await Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1500))]);
@@ -139,6 +162,9 @@ function frame(now) {
     const half = track.scrollWidth / 2;
     mx -= speed * dt / 1000; if (mx <= -half) mx += half;
     track.style.transform = `translate3d(${mx}px,0,0)`;
+  }
+  if (!reduce && cvFoto && y < innerHeight * 1.2) {
+    cvFoto.style.transform = `translate3d(0,${y * -.08}px,0)`;
   }
   if (!reduce && pwrap && y < innerHeight * 1.2) {
     pwrap.style.transform = `translate3d(0,${y * -.12}px,0)`;
@@ -163,6 +189,11 @@ function heroIn() {
     setTimeout(() => $("#roles")?.classList.add("in"), 260);
     setTimeout(() => $("#hero-desc")?.classList.add("in"), 700);
     setTimeout(() => $("#hero-ctas")?.classList.add("in"), 820);
+  }
+  if (cvName) {
+    cvName.classList.add("in");
+    setTimeout(() => cvFoto?.classList.add("in"), 150);
+    cvTypeIn();
   }
   armReveals();
 }

@@ -12,7 +12,7 @@ description: Técnico de sistemas y redes en Madrid (ASIR en curso, Máster en C
         <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3.5L5.5 8l4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
         Volver al inicio
       </a>
-      <h1 class="article-title reveal-lines" data-split>Iván Zubizarreta.</h1>
+      <h1 class="article-title cv-name" id="cv-name" data-letters="Iván Zubizarreta">Iván Zubizarreta</h1>
       <p class="cv-rol fade-up" style="--d:80ms">Técnico de sistemas y redes</p>
       <p class="article-lead fade-up" style="--d:140ms">Estudio ASIR y tengo un Máster en Ciberseguridad. Administro servidores Linux, Proxmox VE y Docker en producción. Busco prácticas o un primer puesto de sistemas, redes o ciberseguridad.</p>
       <dl class="cv-datos fade-up" style="--d:200ms">
@@ -27,18 +27,26 @@ description: Técnico de sistemas y redes en Madrid (ASIR en curso, Máster en C
       </div>
       <p class="cv-en fade-up" style="--d:300ms"><a href="{{ '/assets/cv/Ivan_Zubizarreta_CV_Systems_EN.pdf' | relative_url }}" download>CV in English (PDF)</a></p>
     </div>
-    <figure class="cv-foto fade-up" style="--d:120ms">
-      <picture>
+    <figure class="cv-foto" id="cv-foto">
+      <div class="cv-disco" aria-hidden="true"></div>
+      <div class="cv-img" id="cv-img">
+        <picture>
         <source type="image/webp" srcset="{{ '/assets/img/ivan-480.webp' | relative_url }} 480w, {{ '/assets/img/ivan-800.webp' | relative_url }} 800w" sizes="(max-width:899px) 70vw, 26rem">
         <img src="{{ '/assets/img/ivan-800.png' | relative_url }}" srcset="{{ '/assets/img/ivan-480.png' | relative_url }} 480w, {{ '/assets/img/ivan-800.png' | relative_url }} 800w" sizes="(max-width:899px) 70vw, 26rem" alt="Iván Zubizarreta con traje verde petróleo, camisa blanca y corbata azul" width="800" height="780" fetchpriority="high">
       </picture>
+      </div>
+      <figcaption class="cv-prompt"><span class="cv-pr" aria-hidden="true">›</span> <span id="cv-type" data-type="disponible para prácticas en Madrid">disponible para prácticas en Madrid</span><i class="cv-cur" aria-hidden="true"></i></figcaption>
     </figure>
   </header>
 
+  <section class="marquee cv-marquee" aria-hidden="true">
+    <div class="marquee-track" id="marquee" data-words="Linux|Proxmox VE|Docker|Redes TCP/IP|Nginx|Bastionado|Copias de seguridad|Ciberseguridad"></div>
+  </section>
+
   <section class="cv-bloque" aria-labelledby="h-hago">
-    <h2 class="cv-h" id="h-hago">Lo que ya administro</h2>
+    <h2 class="cv-h reveal-lines" data-split id="h-hago">Lo que ya administro</h2>
     <div class="cv-filas">
-      <div class="cv-fila">
+      <div class="cv-fila draw">
         <div class="cv-cuando"><span>2026 – actualidad</span></div>
         <div>
           <h3>Laboratorio de virtualización</h3>
@@ -50,7 +58,7 @@ description: Técnico de sistemas y redes en Madrid (ASIR en curso, Máster en C
           </ul>
         </div>
       </div>
-      <div class="cv-fila">
+      <div class="cv-fila draw">
         <div class="cv-cuando"><span>2026 – actualidad</span></div>
         <div>
           <h3>Servidor VPS</h3>
@@ -61,7 +69,7 @@ description: Técnico de sistemas y redes en Madrid (ASIR en curso, Máster en C
           </ul>
         </div>
       </div>
-      <div class="cv-fila">
+      <div class="cv-fila draw">
         <div class="cv-cuando"><span>2024 – actualidad</span></div>
         <div>
           <h3>Experiencia laboral</h3>
@@ -73,12 +81,12 @@ description: Técnico de sistemas y redes en Madrid (ASIR en curso, Máster en C
   </section>
 
   <section class="cv-bloque" aria-labelledby="h-formacion">
-    <h2 class="cv-h" id="h-formacion">Formación y acreditaciones</h2>
-    <p class="cv-intro">A la izquierda, lo que he estudiado. A la derecha, el documento que lo demuestra. Si algo todavía no tiene papel, lo pone.</p>
+    <h2 class="cv-h reveal-lines" data-split id="h-formacion">Formación y acreditaciones</h2>
+    <p class="cv-intro fade-up">A la izquierda, lo que he estudiado. A la derecha, el documento que lo demuestra. Si algo todavía no tiene papel, lo pone.</p>
 
     <ol class="acred">
 
-      <li class="acred-fila">
+      <li class="acred-fila draw">
         <div class="acred-estudio">
           <span class="acred-fecha">2026</span>
           <h3>Máster Profesional en Dirección de Ciberseguridad, Hacking Ético y Seguridad Ofensiva</h3>
@@ -105,7 +113,7 @@ description: Técnico de sistemas y redes en Madrid (ASIR en curso, Máster en C
         </div>
       </li>
 
-      <li class="acred-fila">
+      <li class="acred-fila draw">
         <div class="acred-estudio">
           <span class="acred-fecha">2025 – actualidad</span>
           <h3>Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR)</h3>
@@ -117,7 +125,7 @@ description: Técnico de sistemas y redes en Madrid (ASIR en curso, Máster en C
         </div>
       </li>
 
-      <li class="acred-fila">
+      <li class="acred-fila draw">
         <div class="acred-estudio">
           <span class="acred-fecha">2026</span>
           <h3>Cisco Networking Academy</h3>
@@ -137,7 +145,7 @@ description: Técnico de sistemas y redes en Madrid (ASIR en curso, Máster en C
         </div>
       </li>
 
-      <li class="acred-fila">
+      <li class="acred-fila draw">
         <div class="acred-estudio">
           <span class="acred-fecha">2022 – 2024</span>
           <h3>Técnico en Sistemas Microinformáticos y Redes (SMR)</h3>
@@ -153,8 +161,8 @@ description: Técnico de sistemas y redes en Madrid (ASIR en curso, Máster en C
   </section>
 
   <section class="cv-bloque" aria-labelledby="h-aptitudes">
-    <h2 class="cv-h" id="h-aptitudes">Aptitudes</h2>
-    <dl class="cv-aptitudes">
+    <h2 class="cv-h reveal-lines" data-split id="h-aptitudes">Aptitudes</h2>
+    <dl class="cv-aptitudes fade-up">
       <dt>Sistemas</dt><dd>Linux (Ubuntu Server, Debian), Windows Server, Bash, Python, systemd, cron, copias de seguridad.</dd>
       <dt>Redes</dt><dd>TCP/IP, subnetting, DHCP, DNS, VLAN, VPN, SSH, firewall.</dd>
       <dt>Virtualización y seguridad</dt><dd>Proxmox VE, LXC, Docker, Nginx, bastionado, monitorización, soporte técnico.</dd>
