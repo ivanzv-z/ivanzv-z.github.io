@@ -597,11 +597,11 @@ body.from-app .hero-top{padding-top:3rem}
 @media (min-width:1024px){.flag--rev .app-shots{order:2}.flag--rev .flag-body{order:1}.flag .app-shots{align-self:center}}
 
 /* ---------- Formación y acreditaciones ---------- */
-.acred{max-width:64rem;margin:4rem auto 0;border-top:1px solid var(--line)}
+.acred{max-width:64rem;margin:2rem auto 0;border-top:1px solid var(--line)}
 .acred-fila{display:grid;grid-template-columns:1fr;gap:1.75rem;padding:2.5rem 0;border-bottom:1px solid var(--line)}
 @media (min-width:900px){.acred-fila{grid-template-columns:5fr 6fr;gap:3.5rem}}
 .acred-fecha{font-family:var(--font-mono);font-size:var(--fs-small);text-transform:uppercase;letter-spacing:.14em;color:var(--accent-ink);font-weight:600}
-.acred-estudio h2{margin-top:.6rem;font-size:1.35rem;font-weight:600;line-height:1.25}
+.acred-estudio h2,.acred-estudio h3{margin-top:.6rem;font-size:1.35rem;font-weight:600;line-height:1.25}
 .acred-estudio>p{margin-top:.5rem;color:var(--muted)}
 .acred-programa{margin-top:1.25rem;font-size:.95rem;color:var(--muted)}
 .acred-programa summary{cursor:pointer;font-weight:600;color:var(--accent-ink);width:max-content;max-width:100%}
@@ -654,3 +654,36 @@ body.from-app .hero-top{padding-top:3rem}
   .aviso-fiverr-link img{width:5.5rem}
 }
 @media (prefers-reduced-motion:reduce){.aviso-fiverr{transform:none;transition:opacity .2s}}
+
+/* ---------- Formación: cabecera para empresas ---------- */
+.cv-head{max-width:64rem;margin-inline:auto;display:grid;gap:2.5rem;align-items:end}
+@media (min-width:900px){.cv-head{grid-template-columns:7fr 5fr;gap:3.5rem}}
+.cv-head .article-title{margin-top:1.25rem}
+.cv-rol{margin-top:.9rem;font-size:1.25rem;font-weight:600;color:var(--accent-ink)}
+.cv-head .article-lead{margin-top:1.25rem;max-width:40ch}
+.cv-datos{margin-top:1.75rem;display:grid;grid-template-columns:max-content 1fr;gap:.45rem 1.5rem;font-size:.95rem;border-top:1px solid var(--line);padding-top:1.25rem}
+.cv-datos dt{color:var(--muted)}
+.cv-datos dd{font-weight:500}
+.cv-ctas{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.75rem}
+.cv-foto{margin:0;justify-self:center;width:min(26rem,70vw);border-bottom:1px solid var(--line)}
+.cv-foto img{display:block;width:100%;height:auto}
+.cv-bloque{max-width:64rem;margin:5.5rem auto 0}
+.cv-h{font-family:var(--font-display);font-weight:400;text-transform:uppercase;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1;letter-spacing:-.005em}
+.cv-intro{margin-top:1rem;color:var(--muted);max-width:52ch}
+.cv-filas{margin-top:2rem;border-top:1px solid var(--line)}
+.cv-fila{display:grid;gap:.75rem;padding:2rem 0;border-bottom:1px solid var(--line)}
+@media (min-width:900px){.cv-fila{grid-template-columns:14rem 1fr;gap:3.5rem}}
+.cv-cuando span{font-family:var(--font-mono);font-size:var(--fs-small);text-transform:uppercase;letter-spacing:.14em;color:var(--accent-ink);font-weight:600}
+.cv-fila h3{font-size:1.3rem;font-weight:600;line-height:1.25}
+.cv-org{margin-top:.35rem;color:var(--muted)}
+.cv-fila ul{margin-top:1rem;display:grid;gap:.55rem}
+.cv-fila li{position:relative;padding-left:1.1rem;line-height:1.5}
+.cv-fila li::before{content:"";position:absolute;left:0;top:.68em;width:.45rem;height:1px;background:var(--accent)}
+.cv-nota{margin-top:.75rem;line-height:1.5;max-width:56ch}
+.cv-aptitudes{margin-top:2rem;display:grid;border-top:1px solid var(--line)}
+.cv-aptitudes dt{padding-top:1.25rem;font-weight:600}
+.cv-aptitudes dd{padding:.35rem 0 1.25rem;border-bottom:1px solid var(--line);color:var(--muted);line-height:1.55}
+@media (min-width:900px){.cv-aptitudes{grid-template-columns:14rem 1fr;column-gap:3.5rem}.cv-aptitudes dt{padding:1.25rem 0;border-bottom:1px solid var(--line)}.cv-aptitudes dd{padding:1.25rem 0}}
+.cv-cierre{max-width:64rem;margin:6rem auto 0;padding:3rem 0 1rem;border-top:2px solid var(--accent)}
+.cv-cierre h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:600;line-height:1.2;max-width:26ch}
+.cv-cierre p{margin-top:.9rem;color:var(--muted)}

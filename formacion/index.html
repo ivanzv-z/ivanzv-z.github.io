@@ -1,93 +1,172 @@
 ---
 layout: default
-title: Formación y acreditaciones
+title: Iván Zubizarreta · Técnico de sistemas y redes
 body_class: page formacion-page
-description: Lo que he estudiado, junto al documento que lo acredita. Cada línea se puede comprobar.
+description: Técnico de sistemas y redes en Madrid (ASIR en curso, Máster en Ciberseguridad). Formación, proyectos y cada título junto al documento que lo acredita.
 ---
 <article class="article formacion">
-  <header class="article-head">
-    <a class="back" href="{{ '/' | relative_url }}#sobre-mi">
-      <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3.5L5.5 8l4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Volver a Sobre mí
-    </a>
-    <h1 class="article-title reveal-lines" data-split>Formación.</h1>
-    <p class="article-lead fade-up" style="--d:120ms">A la izquierda, lo que he estudiado. A la derecha, el documento que lo demuestra. Si algo todavía no tiene papel, lo pone.</p>
+
+  <header class="cv-head">
+    <div class="cv-texto">
+      <a class="back" href="{{ '/' | relative_url }}#sobre-mi">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3.5L5.5 8l4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Volver al inicio
+      </a>
+      <h1 class="article-title reveal-lines" data-split>Iván Zubizarreta.</h1>
+      <p class="cv-rol fade-up" style="--d:80ms">Técnico de sistemas y redes</p>
+      <p class="article-lead fade-up" style="--d:140ms">Estudio ASIR y tengo un Máster en Ciberseguridad. Administro servidores Linux, Proxmox VE y Docker en producción. Busco prácticas o un primer puesto de sistemas, redes o ciberseguridad.</p>
+      <dl class="cv-datos fade-up" style="--d:200ms">
+        <dt>Dónde</dt><dd>Madrid · presencial, híbrido o remoto</dd>
+        <dt>Horario</dt><dd>Preferencia de mañana</dd>
+        <dt>Idiomas</dt><dd>Español nativo · Inglés B2</dd>
+      </dl>
+      <div class="cv-ctas fade-up" style="--d:260ms">
+        <a class="btn btn-primary" href="mailto:{{ site.email }}?subject=Pr%C3%A1cticas%20%2F%20puesto%20de%20sistemas">Escríbeme {% include arrow.html %}</a>
+        <a class="btn btn-ghost" href="{{ site.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+    <figure class="cv-foto fade-up" style="--d:120ms">
+      <picture>
+        <source type="image/webp" srcset="{{ '/assets/img/ivan-480.webp' | relative_url }} 480w, {{ '/assets/img/ivan-800.webp' | relative_url }} 800w" sizes="(max-width:899px) 70vw, 26rem">
+        <img src="{{ '/assets/img/ivan-800.png' | relative_url }}" srcset="{{ '/assets/img/ivan-480.png' | relative_url }} 480w, {{ '/assets/img/ivan-800.png' | relative_url }} 800w" sizes="(max-width:899px) 70vw, 26rem" alt="Iván Zubizarreta con traje verde petróleo, camisa blanca y corbata azul" width="800" height="780" fetchpriority="high">
+      </picture>
+    </figure>
   </header>
 
-  <ol class="acred">
-
-    <li class="acred-fila">
-      <div class="acred-estudio">
-        <span class="acred-fecha">Jun 2026</span>
-        <h2>Máster Profesional en Dirección de Ciberseguridad, Hacking Ético y Seguridad Ofensiva</h2>
-        <p>EIP International Business School · 1.700 horas · 68 ECTS</p>
-        <details class="acred-programa">
-          <summary>Ver las 19 asignaturas</summary>
-          <p><b>Seguridad ofensiva:</b> hacking ético; criptología; seguridad ofensiva; ciberinteligencia y ciberamenazas; investigación en Deep Web y Dark Web; pruebas de seguridad avanzadas (también OT/IoT).</p>
-          <p><b>Seguridad defensiva:</b> arquitectura de ciberseguridad; ciberseguridad y tecnologías disruptivas; estrategia de ciberseguridad; gestión de crisis y ciberresiliencia; gestión de riesgos; gestión y equipos de respuesta ante ciberincidentes (Blue Team); gobierno y gestión de seguridad TI; normativa y legislación en ciberseguridad; seguridad en el desarrollo de software; tecnologías y procesos de identificación, prevención, protección, respuesta y recuperación.</p>
-          <p><b>Transversal:</b> estrategia para una marca personal en ciberseguridad; habilidades directivas; preparación para certificación internacional de inglés. Y el proyecto de fin de máster.</p>
-        </details>
-      </div>
-      <div class="acred-prueba">
-        <span class="acred-estado ok">Certificado de graduación</span>
-        <div class="acred-docs">
-          <figure class="shot"><img src="{{ '/assets/img/acreditaciones/master-certificado.webp' | relative_url }}" alt="Certificado de graduación del máster, anverso" width="1600" height="1131" loading="lazy"><figcaption>Anverso</figcaption></figure>
-          <figure class="shot"><img src="{{ '/assets/img/acreditaciones/master-programa.webp' | relative_url }}" alt="Certificado de graduación del máster, reverso con el programa" width="1600" height="1131" loading="lazy"><figcaption>Reverso: programa</figcaption></figure>
+  <section class="cv-bloque" aria-labelledby="h-hago">
+    <h2 class="cv-h" id="h-hago">Lo que ya administro</h2>
+    <div class="cv-filas">
+      <div class="cv-fila">
+        <div class="cv-cuando"><span>2026 – actualidad</span></div>
+        <div>
+          <h3>Laboratorio de virtualización</h3>
+          <p class="cv-org">Proxmox VE · Proyecto propio</p>
+          <ul>
+            <li>Mantengo 8 servicios en producción en contenedores LXC y Docker.</li>
+            <li>Migré los 8 contenedores a un disco nuevo sin perder datos, restaurando copias de seguridad.</li>
+            <li>Acceso remoto sin abrir puertos con Tailscale (VPN) y Cloudflare Tunnel.</li>
+          </ul>
         </div>
-        <dl class="acred-datos">
-          <dt>Expedido</dt><dd>17/08/2026</dd>
-          <dt>Nº de registro</dt><dd>MDCHESO/EIP_2026_533</dd>
-        </dl>
-        <!-- base 16, UTF-8 -->
-        <p class="acred-nota">El número del DNI está sustituido por un código. Si lo descifras, sabrás de quién es.</p>
       </div>
-    </li>
+      <div class="cv-fila">
+        <div class="cv-cuando"><span>2026 – actualidad</span></div>
+        <div>
+          <h3>Servidor VPS</h3>
+          <p class="cv-org">Ubuntu Server · OVHcloud</p>
+          <ul>
+            <li>Webs en producción con HTTPS: Nginx como proxy inverso, Let's Encrypt y systemd.</li>
+            <li>Bastionado: SSH solo con clave, Fail2ban, WAF de Cloudflare y bases de datos solo en local.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cv-fila">
+        <div class="cv-cuando"><span>2024 – actualidad</span></div>
+        <div>
+          <h3>Experiencia laboral</h3>
+          <p class="cv-org">Responsable de Caja en Corral de la Morería (2025 – actualidad) · Encargado de Establecimiento en restauración (2024 – 2025)</p>
+          <p class="cv-nota">Trato con clientes, cuadre de caja y responsabilidad sobre un equipo. Lo compagino con los estudios.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <li class="acred-fila">
-      <div class="acred-estudio">
-        <span class="acred-fecha">Nov 2026</span>
-        <h2>Cursos de Cisco Networking Academy</h2>
-        <p>{% for b in site.data.insignias %}{{ b.nombre }}{% unless forloop.last %}, {% endunless %}{% endfor %}.</p>
-      </div>
-      <div class="acred-prueba">
-        <span class="acred-estado ok">Insignias verificables en Credly</span>
-        <ul class="acred-insignias">
-          {%- for b in site.data.insignias %}
-          <li><a href="https://www.credly.com/badges/{{ b.id }}" target="_blank" rel="noopener noreferrer" aria-label="{{ b.nombre }}. Comprobar en Credly (se abre en otra pestaña)">
-            <img src="{{ '/assets/img/insignias/' | append: b.img | relative_url }}" alt="" width="240" height="240" loading="lazy">
-            <span>{{ b.nombre }} {% include arrow.html %}</span>
-          </a></li>
-          {%- endfor %}
-        </ul>
-        <p class="acred-nota">Cada insignia abre su página en Credly, la plataforma que usa Cisco para emitirlas. Ahí se ve a nombre de quién está y cuándo se emitió.</p>
-      </div>
-    </li>
+  <section class="cv-bloque" aria-labelledby="h-formacion">
+    <h2 class="cv-h" id="h-formacion">Formación y acreditaciones</h2>
+    <p class="cv-intro">A la izquierda, lo que he estudiado. A la derecha, el documento que lo demuestra. Si algo todavía no tiene papel, lo pone.</p>
 
-    <li class="acred-fila">
-      <div class="acred-estudio">
-        <span class="acred-fecha">2025 – hoy</span>
-        <h2>Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR)</h2>
-        <p>CEAC FP</p>
-      </div>
-      <div class="acred-prueba">
-        <span class="acred-estado curso">En curso</span>
-        <p class="acred-nota">Todavía lo estoy cursando, así que no hay título. Lo subiré aquí cuando lo tenga.</p>
-      </div>
-    </li>
+    <ol class="acred">
 
-    <li class="acred-fila">
-      <div class="acred-estudio">
-        <span class="acred-fecha">2022 – 2024</span>
-        <h2>Técnico en Sistemas Microinformáticos y Redes (SMR)</h2>
-        <p>IES Palomeras Vallecas</p>
-      </div>
-      <div class="acred-prueba">
-        <span class="acred-estado pendiente">Copia pendiente de subir</span>
-        <p class="acred-nota">Terminado. Aún no he digitalizado el título; en cuanto lo tenga escaneado, aparecerá aquí.</p>
-      </div>
-    </li>
+      <li class="acred-fila">
+        <div class="acred-estudio">
+          <span class="acred-fecha">2026</span>
+          <h3>Máster Profesional en Dirección de Ciberseguridad, Hacking Ético y Seguridad Ofensiva</h3>
+          <p>EIP International Business School · 1.700 h · 68 ECTS</p>
+          <details class="acred-programa">
+            <summary>Ver las 19 asignaturas</summary>
+            <p><b>Seguridad ofensiva:</b> hacking ético; criptología; seguridad ofensiva; ciberinteligencia y ciberamenazas; investigación en Deep Web y Dark Web; pruebas de seguridad avanzadas (también OT/IoT).</p>
+            <p><b>Seguridad defensiva:</b> arquitectura de ciberseguridad; ciberseguridad y tecnologías disruptivas; estrategia de ciberseguridad; gestión de crisis y ciberresiliencia; gestión de riesgos; gestión y equipos de respuesta ante ciberincidentes (Blue Team); gobierno y gestión de seguridad TI; normativa y legislación en ciberseguridad; seguridad en el desarrollo de software; tecnologías y procesos de identificación, prevención, protección, respuesta y recuperación.</p>
+            <p><b>Transversal:</b> estrategia para una marca personal en ciberseguridad; habilidades directivas; preparación para certificación internacional de inglés. Y el proyecto de fin de máster.</p>
+          </details>
+        </div>
+        <div class="acred-prueba">
+          <span class="acred-estado ok">Certificado de graduación</span>
+          <div class="acred-docs">
+            <figure class="shot"><img src="{{ '/assets/img/acreditaciones/master-certificado.webp' | relative_url }}" alt="Certificado de graduación del máster, anverso" width="1600" height="1131" loading="lazy"><figcaption>Anverso</figcaption></figure>
+            <figure class="shot"><img src="{{ '/assets/img/acreditaciones/master-programa.webp' | relative_url }}" alt="Certificado de graduación del máster, reverso con el programa" width="1600" height="1131" loading="lazy"><figcaption>Reverso: programa</figcaption></figure>
+          </div>
+          <dl class="acred-datos">
+            <dt>Expedido</dt><dd>17/08/2026</dd>
+            <dt>Nº de registro</dt><dd>MDCHESO/EIP_2026_533</dd>
+          </dl>
+          <!-- base 16, UTF-8 -->
+          <p class="acred-nota">El número del DNI está sustituido por un código. Si lo descifras, sabrás de quién es.</p>
+        </div>
+      </li>
 
-  </ol>
+      <li class="acred-fila">
+        <div class="acred-estudio">
+          <span class="acred-fecha">2025 – actualidad</span>
+          <h3>Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR)</h3>
+          <p>CEAC FP · 2.º curso</p>
+        </div>
+        <div class="acred-prueba">
+          <span class="acred-estado curso">En curso</span>
+          <p class="acred-nota">Estoy en segundo y busco las prácticas en empresa del ciclo. El título lo subiré aquí cuando lo tenga.</p>
+        </div>
+      </li>
+
+      <li class="acred-fila">
+        <div class="acred-estudio">
+          <span class="acred-fecha">2026</span>
+          <h3>Cisco Networking Academy</h3>
+          <p>{% for b in site.data.insignias %}{{ b.nombre }}{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+        </div>
+        <div class="acred-prueba">
+          <span class="acred-estado ok">Insignias verificables en Credly</span>
+          <ul class="acred-insignias">
+            {%- for b in site.data.insignias %}
+            <li><a href="https://www.credly.com/badges/{{ b.id }}" target="_blank" rel="noopener noreferrer" aria-label="{{ b.nombre }}. Comprobar en Credly (se abre en otra pestaña)">
+              <img src="{{ '/assets/img/insignias/' | append: b.img | relative_url }}" alt="" width="240" height="240" loading="lazy">
+              <span>{{ b.nombre }} {% include arrow.html %}</span>
+            </a></li>
+            {%- endfor %}
+          </ul>
+          <p class="acred-nota">Cada insignia abre su página en Credly, la plataforma que usa Cisco para emitirlas. Ahí se ve a nombre de quién está y cuándo se emitió.</p>
+        </div>
+      </li>
+
+      <li class="acred-fila">
+        <div class="acred-estudio">
+          <span class="acred-fecha">2022 – 2024</span>
+          <h3>Técnico en Sistemas Microinformáticos y Redes (SMR)</h3>
+          <p>IES Palomeras Vallecas</p>
+        </div>
+        <div class="acred-prueba">
+          <span class="acred-estado pendiente">Copia pendiente de subir</span>
+          <p class="acred-nota">Terminado. Aún no he digitalizado el título; en cuanto lo tenga escaneado, aparecerá aquí.</p>
+        </div>
+      </li>
+
+    </ol>
+  </section>
+
+  <section class="cv-bloque" aria-labelledby="h-aptitudes">
+    <h2 class="cv-h" id="h-aptitudes">Aptitudes</h2>
+    <dl class="cv-aptitudes">
+      <dt>Sistemas</dt><dd>Linux (Ubuntu Server, Debian), Windows Server, Bash, Python, systemd, cron, copias de seguridad.</dd>
+      <dt>Redes</dt><dd>TCP/IP, subnetting, DHCP, DNS, VLAN, VPN, SSH, firewall.</dd>
+      <dt>Virtualización y seguridad</dt><dd>Proxmox VE, LXC, Docker, Nginx, bastionado, monitorización, soporte técnico.</dd>
+    </dl>
+  </section>
+
+  <section class="cv-cierre" aria-labelledby="h-cierre">
+    <h2 id="h-cierre">¿Tienes una plaza de prácticas o un puesto junior de sistemas?</h2>
+    <p>Escríbeme y te mando el CV completo.</p>
+    <div class="cv-ctas">
+      <a class="btn btn-primary" href="mailto:{{ site.email }}?subject=Pr%C3%A1cticas%20%2F%20puesto%20de%20sistemas">{{ site.email }} {% include arrow.html %}</a>
+      <a class="btn btn-ghost" href="{{ site.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </section>
 </article>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
