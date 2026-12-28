@@ -684,3 +684,5 @@ body.from-app .hero-top{padding-top:3rem}
 .cv-aptitudes dt{padding-top:1.25rem;font-weight:600}
 .cv-aptitudes dd{padding:.35rem 0 1.25rem;border-bottom:1px solid var(--line);color:var(--muted);line-height:1.55}
 @media (min-width:900px){.cv-aptitudes{grid-template-columns:14rem 1fr}.cv-aptitudes dt{padding:1.25rem 0;border-bottom:1px solid var(--line)}.cv-aptitudes dd{padding:1.25rem 0 1.25rem 3.5rem}}
+.cv-en{margin-top:1rem;font-size:.95rem}
+.cv-en a{color:var(--accent-ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
