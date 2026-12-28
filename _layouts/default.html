@@ -41,14 +41,10 @@
 {%- if page.preloader %}
 <div id="preloader" aria-hidden="true">
   <div class="pl-mark">
-    <svg class="pl-logo" viewBox="0 0 100 100">
-      <rect class="pl-frame" x="2" y="2" width="96" height="96" rx="21" pathLength="1"/>
-      <g transform="translate(3 -2.5)">
-        <path class="pl-chev" d="M15 36 L27 47 L15 58" pathLength="1"/>
-        <path class="pl-z" d="M37 28 H73 L37 66 H73" pathLength="1"/>
-        <rect class="pl-cur" x="61" y="74" width="20" height="7.5" rx="2"/>
-      </g>
-    </svg>
+    <div class="pl-foto">
+      <svg class="pl-ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" pathLength="1"/></svg>
+      <img src="{{ '/assets/img/avatar-256.webp' | relative_url }}" alt="" width="256" height="256">
+    </div>
     <div class="pl-word">{% assign letras = "I,V,Á,N, ,Z" | split: "," %}{% for l in letras %}<span style="--i:{{ forloop.index0 }}">{% if l == " " %}&nbsp;{% else %}{{ l }}{% endif %}</span>{% endfor %}</div>
     <div class="pl-bar"><i id="pl-bar"></i></div>
   </div>

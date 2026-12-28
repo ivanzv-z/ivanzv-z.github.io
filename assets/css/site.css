@@ -107,6 +107,15 @@ code{font-family:var(--font-mono);font-size:.9em;background:var(--surface-2);pad
 #preloader{position:fixed;inset:0;z-index:var(--z-preloader);display:grid;place-items:center;background:#0e4d52;color:#f3f6f5;
   transition:transform .8s var(--ease-in-out),opacity .4s ease}
 #preloader.wipe{transform:translateY(-100%)}
+/* Pantalla de carga: la foto de perfil aparece dentro de un aro que se dibuja */
+.pl-foto{position:relative;width:clamp(8rem,28vmin,13rem);aspect-ratio:1}
+.pl-ring{position:absolute;left:50%;top:50%;width:114%;max-width:none;max-height:none;height:auto;aspect-ratio:1;overflow:visible;transform:translate(-50%,-50%) rotate(-90deg)}
+.pl-ring circle{fill:none;stroke:#ff7043;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:pl-draw 1s var(--ease-in-out) .1s forwards}
+.pl-foto img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px rgba(243,246,245,.18);clip-path:circle(0% at 50% 60%);transform:scale(1.12);
+  animation:pl-foto 1s var(--ease-out) .45s forwards}
+@keyframes pl-foto{to{clip-path:circle(50% at 50% 50%);transform:none}}
+@media (prefers-reduced-motion:reduce){.pl-ring circle{animation:none;stroke-dashoffset:0}.pl-foto img{animation:none;clip-path:none;transform:none}}
+
 #preloader.done{display:none}
 .pl-mark{display:flex;flex-direction:column;align-items:center;gap:1.6rem;transition:transform .5s var(--ease-out),opacity .35s ease}
 #preloader.fade .pl-mark{transform:scale(.94);opacity:0}
@@ -138,7 +147,7 @@ code{font-family:var(--font-mono);font-size:.9em;background:var(--surface-2);pad
 
 .site-nav{position:relative;display:flex;align-items:center;justify-content:space-between;height:4.5rem;padding:0 var(--gutter)}
 .logo{display:flex;align-items:center;gap:.7rem;position:relative;z-index:60}
-.logo svg{width:2.25rem;height:2.25rem}
+.logo-foto{width:2.4rem;height:2.4rem;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--bg),0 0 0 3px var(--accent)}
 .logo-name{font-family:var(--font-display);font-size:1.35rem;text-transform:uppercase;line-height:1}
 .nav-links{display:none;align-items:center;gap:2.5rem}
 .nav-links a:not(.btn){position:relative;font-size:var(--fs-small);font-weight:500;text-transform:uppercase;letter-spacing:.16em;color:var(--muted);transition:color .25s ease}
