@@ -35,7 +35,7 @@ image_alt: Qué se ve en la imagen
 
 ## Cambiar los datos de contacto
 
-Están en `_config.yml`: `email`, `linkedin`, `fiverr` y `github`. Salen en el pie de todas las páginas.
+Están en `_config.yml`: `email`, `linkedin` y `github`. Salen en el pie de todas las páginas.
 
 ## Reseñas
 
