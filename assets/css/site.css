@@ -665,7 +665,7 @@ body.from-app .hero-top{padding-top:3rem}
 .cv-datos dt{color:var(--muted)}
 .cv-datos dd{font-weight:500}
 .cv-ctas{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.75rem}
-.cv-foto{margin:0;justify-self:center;width:min(26rem,70vw);border-bottom:1px solid var(--line)}
+.cv-foto{margin:0;justify-self:center;width:min(26rem,70vw)}
 .cv-foto img{display:block;width:100%;height:auto}
 .cv-bloque{max-width:64rem;margin:5.5rem auto 0}
 .cv-h{font-family:var(--font-display);font-weight:400;text-transform:uppercase;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1;letter-spacing:-.005em}
@@ -683,7 +683,4 @@ body.from-app .hero-top{padding-top:3rem}
 .cv-aptitudes{margin-top:2rem;display:grid;border-top:1px solid var(--line)}
 .cv-aptitudes dt{padding-top:1.25rem;font-weight:600}
 .cv-aptitudes dd{padding:.35rem 0 1.25rem;border-bottom:1px solid var(--line);color:var(--muted);line-height:1.55}
-@media (min-width:900px){.cv-aptitudes{grid-template-columns:14rem 1fr;column-gap:3.5rem}.cv-aptitudes dt{padding:1.25rem 0;border-bottom:1px solid var(--line)}.cv-aptitudes dd{padding:1.25rem 0}}
-.cv-cierre{max-width:64rem;margin:6rem auto 0;padding:3rem 0 1rem;border-top:2px solid var(--accent)}
-.cv-cierre h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:600;line-height:1.2;max-width:26ch}
-.cv-cierre p{margin-top:.9rem;color:var(--muted)}
+@media (min-width:900px){.cv-aptitudes{grid-template-columns:14rem 1fr}.cv-aptitudes dt{padding:1.25rem 0;border-bottom:1px solid var(--line)}.cv-aptitudes dd{padding:1.25rem 0 1.25rem 3.5rem}}
